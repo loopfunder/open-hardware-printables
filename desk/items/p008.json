@@ -1,0 +1,31 @@
+{
+  "id": "p008",
+  "title": "Vertical Laptop & Tablet Desk Stand",
+  "category": "desk-organizers",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p008",
+  "summary": "Weighted dual-slot vertical desktop dock with 22 mm laptop cradle, 12.5 mm tablet channel, flared anti-tip base, side cooling arches, and underside airflow vents.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Modular Desk Organizers",
+    "dimensions_mm": "144.0 x 94.0 x 66.0",
+    "volume_cm3": "410.52 cm3",
+    "filament_est": "244.3 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PLA+ / PETG",
+    "layer_height": "0.24 mm",
+    "infill": "25%",
+    "supports": "Support-free",
+    "hardware": "12 mm silicone pads (4x, optional)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

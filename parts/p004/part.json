@@ -1,0 +1,28 @@
+{
+  "slot": "p004",
+  "title": "FPV Micro Camera Cage Mount",
+  "note": "Single-piece protective 19 mm micro FPV camera cage with M2 pivot and slotted tilt tracks (15 to 45 deg uptilt), 28 mm M3 standoff base ears, and unobstructed lens brow.",
+  "family": "drone-frames",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      38,
+      32,
+      30
+    ],
+    "volume_cm3": 12.44,
+    "filament_g": 7.4,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 1960,
+    "recommended_material": "PETG / TPU 95A",
+    "layer_height_mm": 0.16,
+    "infill_pct": 30,
+    "supports_needed": false,
+    "fasteners": "M2 x 5 mm (4x), M3 x 8 mm (4x)"
+  }
+}

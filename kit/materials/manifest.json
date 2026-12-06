@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "resolution": 512,
+  "materials": {
+    "matte_carbon_pla": {
+      "label": "Matte Carbon-Fiber PLA",
+      "metallic": 0.05,
+      "roughness": 0.56,
+      "density_g_cm3": 1.28,
+      "base_rgb": [
+        42,
+        46,
+        52
+      ],
+      "maps": {
+        "albedo": {
+          "path": "kit/materials/matte_carbon_pla/albedo.jpg",
+          "sha256": "d4d512621de7b3af0a2f44e9723304e4d059e7d7d795d9d2235da042981a357a",
+          "bytes": 6823
+        },
+        "roughness": {
+          "path": "kit/materials/matte_carbon_pla/roughness.jpg",
+          "sha256": "b81925c345216da1f6b4c20ecdc90979638fdfa59b18269bce28a8039aed29d9",
+          "bytes": 18015
+        },
+        "normal": {
+          "path": "kit/materials/matte_carbon_pla/normal.jpg",
+          "sha256": "30f1d2e8002ce316e75c02d75d764116aa3ec9343723ce9a5d8ec62ba9811a66",
+          "bytes": 29643
+        }
+      }
+    },
+    "signal_orange_petg": {
+      "label": "Signal Orange PETG",
+      "metallic": 0.02,
+      "roughness": 0.38,
+      "density_g_cm3": 1.27,
+      "base_rgb": [
+        212,
+        86,
+        34
+      ],
+      "maps": {
+        "albedo": {
+          "path": "kit/materials/signal_orange_petg/albedo.jpg",
+          "sha256": "2ed7659cff39b19c3abed202433df9b7391daa204ef2d46c2f44dc7577cba19c",
+          "bytes": 13558
+        },
+        "roughness": {
+          "path": "kit/materials/signal_orange_petg/roughness.jpg",
+          "sha256": "4a51906e8a8ca8f640f788e046991259a44dba4eba7528f296c8257b8f6db4a8",
+          "bytes": 17108
+        },
+        "normal": {
+          "path": "kit/materials/signal_orange_petg/normal.jpg",
+          "sha256": "dd444b7b02b4909467bcd6d429dfe60bd83086716a72283dddb7e1aeaea672a2",
+          "bytes": 25365
+        }
+      }
+    },
+    "slate_blue_pla": {
+      "label": "Industrial Slate PLA",
+      "metallic": 0.03,
+      "roughness": 0.48,
+      "density_g_cm3": 1.24,
+      "base_rgb": [
+        64,
+        92,
+        118
+      ],
+      "maps": {
+        "albedo": {
+          "path": "kit/materials/slate_blue_pla/albedo.jpg",
+          "sha256": "cd7afec9baa6a1567d24a498e034703e618644ed43115683a6c59309834896bc",
+          "bytes": 10521
+        },
+        "roughness": {
+          "path": "kit/materials/slate_blue_pla/roughness.jpg",
+          "sha256": "27db3762dd8bda1d595cfcd50e18f283e3f0cebfefd93dd1ebac4259f2c63fd3",
+          "bytes": 17744
+        },
+        "normal": {
+          "path": "kit/materials/slate_blue_pla/normal.jpg",
+          "sha256": "dd312b0c1361f3bfa3524052e70218a523974c4075124eaed6383f037b8ce278",
+          "bytes": 24946
+        }
+      }
+    },
+    "warm_sand_pla": {
+      "label": "Warm Stone Matte PLA",
+      "metallic": 0.0,
+      "roughness": 0.58,
+      "density_g_cm3": 1.24,
+      "base_rgb": [
+        176,
+        166,
+        148
+      ],
+      "maps": {
+        "albedo": {
+          "path": "kit/materials/warm_sand_pla/albedo.jpg",
+          "sha256": "fe03b839072aacf6c5036e27ce2015bc61dbb332b08a2af3bea4b3f5f4a75000",
+          "bytes": 12924
+        },
+        "roughness": {
+          "path": "kit/materials/warm_sand_pla/roughness.jpg",
+          "sha256": "39f3aee87598dc4b745f7b274d728839f706b852544c35a4bcb7569eb54f65f7",
+          "bytes": 17462
+        },
+        "normal": {
+          "path": "kit/materials/warm_sand_pla/normal.jpg",
+          "sha256": "4c3b548088fcacbbad375e32fd6770a6d05f54ad96779dedbb143fd8a0900815",
+          "bytes": 24295
+        }
+      }
+    },
+    "anodized_gunmetal": {
+      "label": "Bead-Blasted Anodized Gunmetal",
+      "metallic": 0.72,
+      "roughness": 0.34,
+      "density_g_cm3": 1.27,
+      "base_rgb": [
+        62,
+        68,
+        78
+      ],
+      "maps": {
+        "albedo": {
+          "path": "kit/materials/anodized_gunmetal/albedo.jpg",
+          "sha256": "1cf723a8911b5623109a384f6bc5b017f46cfd7730ef0a2e1c91bf9c7dab895f",
+          "bytes": 5277
+        },
+        "roughness": {
+          "path": "kit/materials/anodized_gunmetal/roughness.jpg",
+          "sha256": "7659da238d429269687100fd077ddfaacd3184d761f618e2a552ef975c5cd5c0",
+          "bytes": 13644
+        },
+        "normal": {
+          "path": "kit/materials/anodized_gunmetal/normal.jpg",
+          "sha256": "e391d66a7aad20747adc2cb860a84de6e6b5ba69f6216def97d5d36a894efa19",
+          "bytes": 11273
+        }
+      }
+    },
+    "satin_brass": {
+      "label": "Machined Satin Brass",
+      "metallic": 0.85,
+      "roughness": 0.28,
+      "density_g_cm3": 8.5,
+      "base_rgb": [
+        184,
+        148,
+        76
+      ],
+      "maps": {
+        "albedo": {
+          "path": "kit/materials/satin_brass/albedo.jpg",
+          "sha256": "c439302e77af28bb0a684c0d9196c0f762f318b7c97e2b6e0f29e9908f053b52",
+          "bytes": 14127
+        },
+        "roughness": {
+          "path": "kit/materials/satin_brass/roughness.jpg",
+          "sha256": "a059bf65c2f90257b40bca432639d03535350151cc929c936c3dba37f6a1f38c",
+          "bytes": 17165
+        },
+        "normal": {
+          "path": "kit/materials/satin_brass/normal.jpg",
+          "sha256": "2cf93e41533b2e758441e3f778894c0d8499923c855f5f48b73d6f61ab28f183",
+          "bytes": 17578
+        }
+      }
+    }
+  }
+}

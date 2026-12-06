@@ -1,0 +1,31 @@
+{
+  "id": "p002",
+  "title": "5-Inch Quadcopter Top Camera Plate",
+  "category": "drone-frames",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p002",
+  "summary": "Tapered quadcopter top deck with 8 M3 standoff mounts, front FPV camera cage keyway slots, raised LiPo anti-slip ribs, battery strap slots, and rear SMA antenna bore.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Parametric Drone Frames",
+    "dimensions_mm": "148.0 x 52.0 x 4.0",
+    "volume_cm3": "21.2 cm3",
+    "filament_est": "12.6 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PETG-CF / Carbon PLA",
+    "layer_height": "0.2 mm",
+    "infill": "35%",
+    "supports": "Support-free",
+    "hardware": "M3 x 6 mm button head (8x)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

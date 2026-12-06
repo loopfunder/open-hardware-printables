@@ -1,0 +1,31 @@
+{
+  "id": "p005",
+  "title": "Gridfinity 2x1 Utility Storage Bin",
+  "category": "desk-organizers",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p005",
+  "summary": "Gridfinity-compatible 42 mm pitch 2x1 storage bin with stepped dual baseplate feet, eight 6 mm bottom magnet sockets, curved front finger scoop, and top stacking lip.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Modular Desk Organizers",
+    "dimensions_mm": "83.5 x 41.5 x 42.0",
+    "volume_cm3": "46.22 cm3",
+    "filament_est": "27.5 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PLA / PETG",
+    "layer_height": "0.2 mm",
+    "infill": "15%",
+    "supports": "Support-free",
+    "hardware": "6 x 2 mm neodymium magnets (8x, optional)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

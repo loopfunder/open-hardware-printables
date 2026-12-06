@@ -1,0 +1,28 @@
+{
+  "slot": "p014",
+  "title": "2020 Aluminum Extrusion Corner Gusset",
+  "note": "90-degree structural corner gusset for 2020 V-slot and T-slot aluminum extrusion with dual 5.8 mm alignment key tabs, M5 oblong bolt slots, and recessed triangular side webs.",
+  "family": "robotics-brackets",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      20,
+      37.7,
+      37.7
+    ],
+    "volume_cm3": 7.97,
+    "filament_g": 4.7,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 790,
+    "recommended_material": "PETG / ABS / ASA",
+    "layer_height_mm": 0.2,
+    "infill_pct": 45,
+    "supports_needed": false,
+    "fasteners": "M5 x 10 mm + 2020 T-nuts (2x)"
+  }
+}

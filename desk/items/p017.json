@@ -1,0 +1,23 @@
+{
+  "id": "p017",
+  "title": "GPS & Compass Folding Mast Pedestal",
+  "category": "drone-frames",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p017",
+  "summary": "20x20 mm M3 quadcopter rear mast mount with 4.2 mm carbon tube clamp and zip-tie strain relief.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Parametric Drone Frames",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

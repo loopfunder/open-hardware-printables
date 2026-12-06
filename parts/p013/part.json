@@ -1,0 +1,28 @@
+{
+  "slot": "p013",
+  "title": "NEMA-17 Stepper Motor L-Bracket Mount",
+  "note": "Rigid NEMA-17 stepper L-bracket with 31x31 mm M3 face bolt pattern, 22.5 mm pilot boss bore, dual M5 oblong adjustment slots on the base flange, and twin triangular gusset ribs.",
+  "family": "robotics-brackets",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      54,
+      54,
+      52
+    ],
+    "volume_cm3": 27.88,
+    "filament_g": 16.6,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 1384,
+    "recommended_material": "PETG / ABS / ASA",
+    "layer_height_mm": 0.2,
+    "infill_pct": 40,
+    "supports_needed": false,
+    "fasteners": "M3 x 8 mm (4x), M5 x 12 mm + T-nuts (2x)"
+  }
+}

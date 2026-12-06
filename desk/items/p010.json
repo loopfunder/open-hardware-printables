@@ -1,0 +1,31 @@
+{
+  "id": "p010",
+  "title": "Angled Desktop Micro-Synth Enclosure Shell",
+  "category": "synth-audio",
+  "tier": "showcase",
+  "points": 6,
+  "slot_path": "parts/p010",
+  "summary": "Ergonomic 15-degree angled desktop micro-synth housing with 4 internal M3 heat-set insert standoffs, rear USB-C, dual 6.35 mm TRS, 3.5 mm MIDI/sync and power cutouts, plus side cooling louvers.",
+  "effort": {
+    "minutes": 30,
+    "model": "standard"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "dimensions_mm": "164.0 x 106.0 x 50.0",
+    "volume_cm3": "125.94 cm3",
+    "filament_est": "75 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PLA / PETG",
+    "layer_height": "0.2 mm",
+    "infill": "20%",
+    "supports": "Support-free",
+    "hardware": "M3 heat-set brass inserts (4x), M3 x 8 mm screws (4x)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

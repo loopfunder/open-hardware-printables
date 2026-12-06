@@ -1,0 +1,28 @@
+{
+  "slot": "p015",
+  "title": "MG996R Standard Servo Pan U-Bracket",
+  "note": "Pan-tilt U-yoke for standard 40x20 mm servos (MG996R, DS3218, S3003) with 40.6x20.6 mm servo pocket, four M3 flange bolt holes, and opposite coaxial 6.2 mm pivot bearing boss.",
+  "family": "robotics-brackets",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      60,
+      41.25,
+      38
+    ],
+    "volume_cm3": 26.3,
+    "filament_g": 15.7,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 2514,
+    "recommended_material": "PETG / ABS",
+    "layer_height_mm": 0.2,
+    "infill_pct": 35,
+    "supports_needed": false,
+    "fasteners": "M3 x 10 mm (8x), 6 mm pivot bushing"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "p001",
+  "title": "5-Inch Quadcopter Main Bottom Plate",
+  "category": "drone-frames",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p001",
+  "summary": "X-frame quadcopter main bottom plate with 30.5x30.5 mm and 20x20 mm M3 flight-controller stacks, arm-root M3 clamp holes, battery strap slots, and chamfered lightening pockets.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Parametric Drone Frames",
+    "dimensions_mm": "159.1 x 159.1 x 4.0",
+    "volume_cm3": "45.69 cm3",
+    "filament_est": "27.2 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PETG-CF / Carbon PLA",
+    "layer_height": "0.2 mm",
+    "infill": "40%",
+    "supports": "Support-free",
+    "hardware": "M3 x 8 mm socket head (16x)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "p032",
+  "title": "608ZZ Bearing Pillow Block Housing",
+  "category": "robotics-brackets",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p032",
+  "summary": "Self-aligning 22 mm bore pillow block for standard 608 skate bearings with slotted M5 base tabs.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Robotics Brackets",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

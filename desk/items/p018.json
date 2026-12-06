@@ -1,0 +1,23 @@
+{
+  "id": "p018",
+  "title": "3-Inch Cinewhoop Prop Duct Shroud",
+  "category": "drone-frames",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p018",
+  "summary": "Aerodynamic 80 mm inner-diameter prop guard duct with 12x12 mm M2 motor tabs and shock bumper rim.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Parametric Drone Frames",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

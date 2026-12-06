@@ -1,0 +1,23 @@
+{
+  "id": "p027",
+  "title": "42HP Portable Skiff Side Cheek Pair",
+  "category": "synth-audio",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p027",
+  "summary": "Ergonomic 20-degree tilted Eurorack skiff cheek with M4 rail mounting bosses and recessed rubber feet.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

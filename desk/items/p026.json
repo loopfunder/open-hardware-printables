@@ -1,0 +1,23 @@
+{
+  "id": "p026",
+  "title": "Slanted 3.5mm Audio Jack Breakout Pod",
+  "category": "synth-audio",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p026",
+  "summary": "Compact 4-channel passive splitter box shell with 6.2 mm jack holes and M3 corner closure bosses.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

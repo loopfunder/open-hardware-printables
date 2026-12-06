@@ -1,0 +1,23 @@
+{
+  "id": "p020",
+  "title": "Dual-Antenna Receiver & XT60 Tail Block",
+  "category": "drone-frames",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p020",
+  "summary": "Rear quadcopter bulkhead combining an XT60 press-fit socket with dual 90-degree antenna guide tubes.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Parametric Drone Frames",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

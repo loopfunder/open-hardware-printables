@@ -1,0 +1,31 @@
+{
+  "id": "p007",
+  "title": "Angled USB-C & SD Card Desk Caddy",
+  "category": "desk-organizers",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p007",
+  "summary": "Ergonomic 18-degree sloped media caddy with precision pockets for 4 USB-A drives, 4 USB-C dongles, 3 SD cards, 4 microSD cards, rear adapter trough, and 10 mm foot recesses.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Modular Desk Organizers",
+    "dimensions_mm": "116.0 x 64.0 x 38.3",
+    "volume_cm3": "190.33 cm3",
+    "filament_est": "113.3 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PLA / Matte PLA",
+    "layer_height": "0.2 mm",
+    "infill": "20%",
+    "supports": "Support-free",
+    "hardware": "10 mm silicone bumper feet (4x, optional)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

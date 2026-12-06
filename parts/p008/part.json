@@ -1,0 +1,28 @@
+{
+  "slot": "p008",
+  "title": "Vertical Laptop & Tablet Desk Stand",
+  "note": "Weighted dual-slot vertical desktop dock with 22 mm laptop cradle, 12.5 mm tablet channel, flared anti-tip base, side cooling arches, and underside airflow vents.",
+  "family": "desk-organizers",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      144,
+      94,
+      66
+    ],
+    "volume_cm3": 410.52,
+    "filament_g": 244.3,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 1954,
+    "recommended_material": "PLA+ / PETG",
+    "layer_height_mm": 0.24,
+    "infill_pct": 25,
+    "supports_needed": false,
+    "fasteners": "12 mm silicone pads (4x, optional)"
+  }
+}

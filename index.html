@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Open Hardware Printables — Parametric 3D-Printable Library · Loopfunder Help Build</title>
+  <meta name="description" content="Explore parametric CC0-1.0 3D-printable open hardware parts built deterministically in Blender 5.3 with watertight STL, GLB, glTF, and USDZ exports.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Open Hardware Printables">
+  <meta property="og:title" content="Open Hardware Printables — Parametric 3D-Printable Library">
+  <meta property="og:description" content="Watertight CC0-1.0 parametric drone frames, Gridfinity organizers, Eurorack synth cases, and robotics brackets with 1-click STL, USDZ, and GLB downloads.">
+  <meta property="og:image" content="https://loopfunder.github.io/open-hardware-printables/shots/cover.jpg">
+  <meta property="og:image:alt" content="Sixteen parametric 3D-printable open hardware parts arranged on a dark fabrication cutting mat">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#bench-main">Skip to fabrication bench</a>
+  <header class="masthead shell">
+    <a class="brand" href="./">
+      <img src="./favicon.svg" alt="" width="28" height="28">
+      <span>Open Hardware Printables</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#exhibit">3D Bench</a>
+      <a href="#collection">Catalogue</a>
+      <a href="#workshop">Open Slots</a>
+      <a href="./catalog.json">catalog.json</a>
+      <a href="https://loopfunder.com/help-build/open-hardware-printables">Help Build ↗</a>
+    </nav>
+  </header>
+
+  <main id="bench-main" tabindex="-1" class="shell">
+    <section class="intro" aria-labelledby="project-name">
+      <div class="intro-copy">
+        <p class="kicker">CC0-1.0 Hardware · Apache-2.0 Code · Watertight Manifold STL</p>
+        <h1 id="project-name">Open Hardware <em>Printables</em></h1>
+        <p class="lede">Parametric 3D-printable drone frames, Gridfinity desk organizers, synth enclosures, and robotics brackets generated from readable Blender 5.3 <code>build.py</code> scripts. Every part is manifold-checked and ready to slice.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#exhibit">Inspect 3D Bench</a>
+          <a class="btn" href="https://github.com/loopfunder/open-hardware-printables/releases/latest" target="_blank" rel="noopener">Download Release Zip ↓</a>
+          <a class="btn" href="./use.txt">use.txt</a>
+        </div>
+      </div>
+      <figure class="hero-frame">
+        <picture>
+          <source media="(max-width: 720px)" srcset="./shots/world-mobile.jpg">
+          <img src="./shots/world.jpg" alt="Sixteen parametric 3D-printable open hardware parts on a 20 mm fabrication cutting mat">
+        </picture>
+        <figcaption>
+          <span><strong>Fabrication Cutting Mat</strong> · 4 hardware families at 1:1 print scale</span>
+          <span id="count-line" role="status">Loading desk counts…</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-k">Built / Planned</div>
+        <div class="stat-v" id="stat-built">16 / 32</div>
+        <div class="stat-s" id="stat-built-sub">4 open hardware families</div>
+      </div>
+      <div class="stat">
+        <div class="stat-k">Manifold Check</div>
+        <div class="stat-v">0 holes</div>
+        <div class="stat-s">Watertight binary STL · grounded Z = 0</div>
+      </div>
+      <div class="stat">
+        <div class="stat-k">Reproducibility</div>
+        <div class="stat-v">build.py</div>
+        <div class="stat-s">Deterministic Blender 5.3.0 CAD source</div>
+      </div>
+      <div class="stat">
+        <div class="stat-k">Export Formats</div>
+        <div class="stat-v">STL · GLB · USDZ</div>
+        <div class="stat-s">Millimetre STL + 1:1 metre glTF &amp; AR</div>
+      </div>
+    </div>
+
+    <div id="load-status" class="panel" role="status"><strong>Loading fabrication bench…</strong> Reading <code>parts/index.json</code>.</div>
+    <noscript><p class="panel">Enable JavaScript for the interactive 3D inspection bench, or browse <a href="./catalog.json">catalog.json</a> and <a href="./use.txt">use.txt</a>.</p></noscript>
+
+    <section class="exhibit" id="exhibit" aria-labelledby="exhibit-title" hidden>
+      <div class="instrument">
+        <div class="stage">
+          <div class="board-head">
+            <span id="stage-code">P001 · DRONE FRAMES</span>
+            <span class="watertight-badge" id="stage-manifold">Watertight · 0 non-manifold</span>
+          </div>
+          <div id="part-viewer" class="bench-stage"></div>
+          <div class="board-foot">
+            <span>Drag to orbit · Scroll to zoom · Click any part to inspect</span>
+            <span>STL in mm · glTF/USDZ in 1:1 m</span>
+          </div>
+        </div>
+        <div class="stage-controls">
+          <button type="button" id="view-overview">Bench overview</button>
+          <button type="button" id="copy">Copy part link</button>
+          <span class="sr-only" id="copy-status" role="status"></span>
+        </div>
+      </div>
+
+      <div class="placard">
+        <p class="kicker" id="exhibit-family">Parametric Drone Frames</p>
+        <h2 tabindex="-1" id="exhibit-title">5-Inch Quadcopter Main Bottom Plate</h2>
+        <p class="byline" id="exhibit-author">By ~bench-fab-smith · CC0-1.0</p>
+        <p id="exhibit-note" class="curator-note"></p>
+
+        <div class="print-metrics" id="print-metrics">
+          <div class="metric">
+            <span class="metric-k">Print Size (mm)</span>
+            <strong class="metric-v" id="metric-dims">—</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-k">Est. Filament</span>
+            <strong class="metric-v" id="metric-filament">—</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-k">Solid Volume</span>
+            <strong class="metric-v" id="metric-volume">—</strong>
+          </div>
+        </div>
+
+        <div class="download-primary">
+          <a class="btn btn-primary" id="dl-stl" href="./parts/p001/part.stl" download>Download .STL ↓</a>
+          <a class="btn" id="dl-usdz" href="./parts/p001/part.usdz" download>.USDZ ↓</a>
+          <a class="btn" id="dl-glb" href="./parts/p001/part.glb" download>.GLB ↓</a>
+        </div>
+
+        <div class="placard-actions">
+          <a id="piece-page-link" class="btn" href="https://loopfunder.com/help-build/open-hardware-printables/piece/p001" target="_blank" rel="noopener">Piece page ↗</a>
+          <a id="ar-link" class="ar-badge" rel="ar" href="./parts/p001/part.usdz">
+            <img id="ar-thumb" src="./thumbs/p001.jpg" alt="View in AR">
+            <span>AR Quick Look</span>
+          </a>
+        </div>
+
+        <table class="spec-table">
+          <caption class="sr-only">3D print and hardware specifications</caption>
+          <tbody id="spec-rows"></tbody>
+        </table>
+
+        <div class="record-links">
+          <a class="btn btn-sm" id="dl-gltf" href="./parts/p001/part.gltf" download>part.gltf ↓</a>
+          <a class="btn btn-sm" id="dl-build" href="./parts/p001/build.py" target="_blank" rel="noopener">build.py</a>
+          <a class="btn btn-sm" id="dl-json" href="./parts/p001/part.json" target="_blank" rel="noopener">part.json</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="collection" aria-labelledby="collection-title" hidden>
+      <div class="collection-header">
+        <div>
+          <h2 id="collection-title">Verified Printable Catalogue</h2>
+          <p id="collection-count" class="muted"></p>
+        </div>
+        <div class="filter-bar" id="family-filters" role="group" aria-label="Filter parts by family"></div>
+      </div>
+      <ul id="catalogue" class="catalogue"></ul>
+    </section>
+
+    <section id="workshop" aria-labelledby="workshop-title" hidden>
+      <div class="collection-header">
+        <div>
+          <h2 id="workshop-title">Open Part Slots</h2>
+          <p id="slot-count" class="muted" role="status"></p>
+        </div>
+        <label class="select-wrap">Family
+          <select id="slot-family-filter">
+            <option value="all">All families</option>
+            <option value="drone-frames">Parametric Drone Frames</option>
+            <option value="desk-organizers">Modular Desk Organizers</option>
+            <option value="synth-audio">Synth &amp; Audio Cases</option>
+            <option value="robotics-brackets">Robotics Brackets</option>
+          </select>
+        </label>
+      </div>
+      <ul class="catalogue slot-list" id="slots"></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="mats-title">
+      <h2 id="mats-title">Shared Filament &amp; Hardware PBR Library</h2>
+      <p class="muted">All parts reference <code>kit/materials/manifest.json</code> so independent contributors produce brackets, enclosures, and frames with matching surface grain under studio lighting.</p>
+      <div class="mats-grid" id="mats-grid"></div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>Open Hardware Printables · Loopfunder Help Build</span>
+    <nav aria-label="Project resources">
+      <a href="./LICENSE-ASSETS">Parts · CC0 1.0</a>
+      <a href="./LICENSE">Code · Apache 2.0</a>
+      <a href="./use.txt">use.txt</a>
+      <a href="./catalog.json">catalog.json</a>
+      <a href="https://github.com/loopfunder/open-hardware-printables">Source ↗</a>
+    </nav>
+  </footer>
+</body>
+</html>

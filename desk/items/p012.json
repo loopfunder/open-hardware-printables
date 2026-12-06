@@ -1,0 +1,31 @@
+{
+  "id": "p012",
+  "title": "Eurorack Patch Cable Desktop Comb Holder",
+  "category": "synth-audio",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p012",
+  "summary": "Cantilevered 12-slot comb organizer for 3.5 mm TS/TRS patch cables with flared entry notches, rounded strain-relief seats, 3 under-deck gussets, and countersunk M4 mounting holes.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "dimensions_mm": "144.0 x 58.0 x 30.0",
+    "volume_cm3": "69.8 cm3",
+    "filament_est": "41.5 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PETG / PLA",
+    "layer_height": "0.2 mm",
+    "infill": "25%",
+    "supports": "Support-free",
+    "hardware": "M4 countersunk wood/machine screws (3x)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

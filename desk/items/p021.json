@@ -1,0 +1,23 @@
+{
+  "id": "p021",
+  "title": "Gridfinity 1x1 Hex Bit Holder (16-Bit)",
+  "category": "desk-organizers",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p021",
+  "summary": "Single-cell 42x42 mm Gridfinity insert holding sixteen 1/4-inch (6.35 mm) hex screwdriver bits.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Modular Desk Organizers",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

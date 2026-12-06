@@ -1,0 +1,28 @@
+{
+  "slot": "p009",
+  "title": "12HP Eurorack Control Faceplate",
+  "note": "Doepfer 3U 12HP synthesizer faceplate (60.6 x 128.5 mm) with 4 slotted M3 rail mounts at 122.5 mm pitch, 4 potentiometer bores with anti-rotation dimples, 6 3.5 mm jack bores, and 2 LED bezels.",
+  "family": "synth-audio",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      60.6,
+      128.5,
+      5.7
+    ],
+    "volume_cm3": 24.93,
+    "filament_g": 14.8,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 2674,
+    "recommended_material": "PLA / PETG / ASA",
+    "layer_height_mm": 0.16,
+    "infill_pct": 40,
+    "supports_needed": false,
+    "fasteners": "M3 x 6 mm Eurorack rail screws (4x)"
+  }
+}

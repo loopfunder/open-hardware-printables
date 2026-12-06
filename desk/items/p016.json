@@ -1,0 +1,31 @@
+{
+  "id": "p016",
+  "title": "Modular Cable Drag-Chain Link",
+  "category": "robotics-brackets",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p016",
+  "summary": "Articulated snap-together CNC and 3D-printer cable carrier link with 14x12 mm internal channel, integrated 4.4 mm cylindrical hinge pins, mating sockets, and top retention crossbar.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Robotics Brackets",
+    "dimensions_mm": "40.8 x 28.0 x 18.0",
+    "volume_cm3": "7.09 cm3",
+    "filament_est": "4.2 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PETG / Nylon",
+    "layer_height": "0.16 mm",
+    "infill": "35%",
+    "supports": "Support-free",
+    "hardware": "Snap-fit modular links (no fasteners)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

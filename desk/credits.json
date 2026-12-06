@@ -1,0 +1,103 @@
+{
+  "schema": "loopfunder-desk-credits-v1",
+  "slug": "open-hardware-printables",
+  "source": "https://loopfunder.com/api/desk?action=board&project=open-hardware-printables",
+  "items": {
+    "p001": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p002": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p003": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p004": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p005": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p006": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p007": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p008": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p009": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p010": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p011": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p012": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p013": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p014": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p015": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    },
+    "p016": {
+      "maker": "~bench-fab-smith",
+      "makers": [
+        "~bench-fab-smith"
+      ]
+    }
+  }
+}

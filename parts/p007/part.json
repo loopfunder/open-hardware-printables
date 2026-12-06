@@ -1,0 +1,28 @@
+{
+  "slot": "p007",
+  "title": "Angled USB-C & SD Card Desk Caddy",
+  "note": "Ergonomic 18-degree sloped media caddy with precision pockets for 4 USB-A drives, 4 USB-C dongles, 3 SD cards, 4 microSD cards, rear adapter trough, and 10 mm foot recesses.",
+  "family": "desk-organizers",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      116,
+      64,
+      38.32
+    ],
+    "volume_cm3": 190.33,
+    "filament_g": 113.3,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 2090,
+    "recommended_material": "PLA / Matte PLA",
+    "layer_height_mm": 0.2,
+    "infill_pct": 20,
+    "supports_needed": false,
+    "fasteners": "10 mm silicone bumper feet (4x, optional)"
+  }
+}

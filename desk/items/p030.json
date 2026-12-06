@@ -1,0 +1,23 @@
+{
+  "id": "p030",
+  "title": "HC-SR04 Ultrasonic Sensor Gimbal Bracket",
+  "category": "robotics-brackets",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p030",
+  "summary": "Dual 16.2 mm transducer bezel mount with M3 servo-horn base tabs for autonomous rover heads.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Robotics Brackets",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

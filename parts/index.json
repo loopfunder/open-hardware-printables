@@ -1,0 +1,1598 @@
+{
+  "version": 1,
+  "project": "open-hardware-printables",
+  "generated_by": "tools/registry/build-parts-index.mjs",
+  "counts": {
+    "total": 32,
+    "built": 16,
+    "open": 16
+  },
+  "credits": [
+    {
+      "id": "p001",
+      "title": "5-Inch Quadcopter Main Bottom Plate",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p002",
+      "title": "5-Inch Quadcopter Top Camera Plate",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p003",
+      "title": "5-Inch Quadcopter Motor Arm Strut",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p004",
+      "title": "FPV Micro Camera Cage Mount",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p005",
+      "title": "Gridfinity 2x1 Utility Storage Bin",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p006",
+      "title": "Gridfinity 2x2 Divided Parts Bin",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p007",
+      "title": "Angled USB-C & SD Card Desk Caddy",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p008",
+      "title": "Vertical Laptop & Tablet Desk Stand",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p009",
+      "title": "12HP Eurorack Control Faceplate",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p010",
+      "title": "Angled Desktop Micro-Synth Enclosure Shell",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p011",
+      "title": "Knurled Rotary Encoder Knob (6mm D-Shaft)",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p012",
+      "title": "Eurorack Patch Cable Desktop Comb Holder",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p013",
+      "title": "NEMA-17 Stepper Motor L-Bracket Mount",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p014",
+      "title": "2020 Aluminum Extrusion Corner Gusset",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p015",
+      "title": "MG996R Standard Servo Pan U-Bracket",
+      "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p016",
+      "title": "Modular Cable Drag-Chain Link",
+      "maker": "~bench-fab-smith"
+    }
+  ],
+  "items": [
+    {
+      "id": "p001",
+      "item_id": "p001",
+      "title": "5-Inch Quadcopter Main Bottom Plate",
+      "category": "drone-frames",
+      "tier": "standard",
+      "summary": "X-frame quadcopter main bottom plate with 30.5x30.5 mm and 20x20 mm M3 flight-controller stacks, arm-root M3 clamp holes, battery strap slots, and chamfered lightening pockets.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "dimensions_mm": "159.1 x 159.1 x 4.0",
+        "volume_cm3": "45.69 cm3",
+        "filament_est": "27.2 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG-CF / Carbon PLA",
+        "layer_height": "0.2 mm",
+        "infill": "40%",
+        "supports": "Support-free",
+        "hardware": "M3 x 8 mm socket head (16x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          159.08,
+          159.08,
+          4
+        ],
+        "volume_cm3": 45.69,
+        "filament_g": 27.2,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 4206,
+        "recommended_material": "PETG-CF / Carbon PLA",
+        "layer_height_mm": 0.2,
+        "infill_pct": 40,
+        "supports_needed": false,
+        "fasteners": "M3 x 8 mm socket head (16x)"
+      },
+      "geometry": {
+        "triangles": 4206
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p001",
+        "title": "5-Inch Quadcopter Main Bottom Plate",
+        "note": "X-frame quadcopter main bottom plate with 30.5x30.5 mm and 20x20 mm M3 flight-controller stacks, arm-root M3 clamp holes, battery strap slots, and chamfered lightening pockets.",
+        "family": "drone-frames",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            159.08,
+            159.08,
+            4
+          ],
+          "volume_cm3": 45.69,
+          "filament_g": 27.2,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 4206,
+          "recommended_material": "PETG-CF / Carbon PLA",
+          "layer_height_mm": 0.2,
+          "infill_pct": 40,
+          "supports_needed": false,
+          "fasteners": "M3 x 8 mm socket head (16x)"
+        }
+      }
+    },
+    {
+      "id": "p002",
+      "item_id": "p002",
+      "title": "5-Inch Quadcopter Top Camera Plate",
+      "category": "drone-frames",
+      "tier": "starter",
+      "summary": "Tapered quadcopter top deck with 8 M3 standoff mounts, front FPV camera cage keyway slots, raised LiPo anti-slip ribs, battery strap slots, and rear SMA antenna bore.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "dimensions_mm": "148.0 x 52.0 x 4.0",
+        "volume_cm3": "21.2 cm3",
+        "filament_est": "12.6 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG-CF / Carbon PLA",
+        "layer_height": "0.2 mm",
+        "infill": "35%",
+        "supports": "Support-free",
+        "hardware": "M3 x 6 mm button head (8x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          148,
+          52,
+          4
+        ],
+        "volume_cm3": 21.2,
+        "filament_g": 12.6,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2966,
+        "recommended_material": "PETG-CF / Carbon PLA",
+        "layer_height_mm": 0.2,
+        "infill_pct": 35,
+        "supports_needed": false,
+        "fasteners": "M3 x 6 mm button head (8x)"
+      },
+      "geometry": {
+        "triangles": 2966
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p002",
+        "title": "5-Inch Quadcopter Top Camera Plate",
+        "note": "Tapered quadcopter top deck with 8 M3 standoff mounts, front FPV camera cage keyway slots, raised LiPo anti-slip ribs, battery strap slots, and rear SMA antenna bore.",
+        "family": "drone-frames",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            148,
+            52,
+            4
+          ],
+          "volume_cm3": 21.2,
+          "filament_g": 12.6,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2966,
+          "recommended_material": "PETG-CF / Carbon PLA",
+          "layer_height_mm": 0.2,
+          "infill_pct": 35,
+          "supports_needed": false,
+          "fasteners": "M3 x 6 mm button head (8x)"
+        }
+      }
+    },
+    {
+      "id": "p003",
+      "item_id": "p003",
+      "title": "5-Inch Quadcopter Motor Arm Strut",
+      "category": "drone-frames",
+      "tier": "starter",
+      "summary": "Tapered 6 mm motor arm strut with 16x16 to 19x19 mm radial M3 brushless motor slots, 8.2 mm C-clip relief bore, recessed I-beam truss pockets, and dual M3 root bolt holes.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "dimensions_mm": "112.0 x 28.0 x 6.0",
+        "volume_cm3": "11.44 cm3",
+        "filament_est": "6.8 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG / Nylon-CF",
+        "layer_height": "0.16 mm",
+        "infill": "50%",
+        "supports": "Support-free",
+        "hardware": "M3 x 10 mm (6x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          112,
+          28,
+          6
+        ],
+        "volume_cm3": 11.44,
+        "filament_g": 6.8,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 1920,
+        "recommended_material": "PETG / Nylon-CF",
+        "layer_height_mm": 0.16,
+        "infill_pct": 50,
+        "supports_needed": false,
+        "fasteners": "M3 x 10 mm (6x)"
+      },
+      "geometry": {
+        "triangles": 1920
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p003",
+        "title": "5-Inch Quadcopter Motor Arm Strut",
+        "note": "Tapered 6 mm motor arm strut with 16x16 to 19x19 mm radial M3 brushless motor slots, 8.2 mm C-clip relief bore, recessed I-beam truss pockets, and dual M3 root bolt holes.",
+        "family": "drone-frames",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            112,
+            28,
+            6
+          ],
+          "volume_cm3": 11.44,
+          "filament_g": 6.8,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 1920,
+          "recommended_material": "PETG / Nylon-CF",
+          "layer_height_mm": 0.16,
+          "infill_pct": 50,
+          "supports_needed": false,
+          "fasteners": "M3 x 10 mm (6x)"
+        }
+      }
+    },
+    {
+      "id": "p004",
+      "item_id": "p004",
+      "title": "FPV Micro Camera Cage Mount",
+      "category": "drone-frames",
+      "tier": "standard",
+      "summary": "Single-piece protective 19 mm micro FPV camera cage with M2 pivot and slotted tilt tracks (15 to 45 deg uptilt), 28 mm M3 standoff base ears, and unobstructed lens brow.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "dimensions_mm": "38.0 x 32.0 x 30.0",
+        "volume_cm3": "12.44 cm3",
+        "filament_est": "7.4 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG / TPU 95A",
+        "layer_height": "0.16 mm",
+        "infill": "30%",
+        "supports": "Support-free",
+        "hardware": "M2 x 5 mm (4x), M3 x 8 mm (4x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          38,
+          32,
+          30
+        ],
+        "volume_cm3": 12.44,
+        "filament_g": 7.4,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 1960,
+        "recommended_material": "PETG / TPU 95A",
+        "layer_height_mm": 0.16,
+        "infill_pct": 30,
+        "supports_needed": false,
+        "fasteners": "M2 x 5 mm (4x), M3 x 8 mm (4x)"
+      },
+      "geometry": {
+        "triangles": 1960
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p004",
+        "title": "FPV Micro Camera Cage Mount",
+        "note": "Single-piece protective 19 mm micro FPV camera cage with M2 pivot and slotted tilt tracks (15 to 45 deg uptilt), 28 mm M3 standoff base ears, and unobstructed lens brow.",
+        "family": "drone-frames",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            38,
+            32,
+            30
+          ],
+          "volume_cm3": 12.44,
+          "filament_g": 7.4,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 1960,
+          "recommended_material": "PETG / TPU 95A",
+          "layer_height_mm": 0.16,
+          "infill_pct": 30,
+          "supports_needed": false,
+          "fasteners": "M2 x 5 mm (4x), M3 x 8 mm (4x)"
+        }
+      }
+    },
+    {
+      "id": "p005",
+      "item_id": "p005",
+      "title": "Gridfinity 2x1 Utility Storage Bin",
+      "category": "desk-organizers",
+      "tier": "starter",
+      "summary": "Gridfinity-compatible 42 mm pitch 2x1 storage bin with stepped dual baseplate feet, eight 6 mm bottom magnet sockets, curved front finger scoop, and top stacking lip.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "dimensions_mm": "83.5 x 41.5 x 42.0",
+        "volume_cm3": "46.22 cm3",
+        "filament_est": "27.5 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PLA / PETG",
+        "layer_height": "0.2 mm",
+        "infill": "15%",
+        "supports": "Support-free",
+        "hardware": "6 x 2 mm neodymium magnets (8x, optional)"
+      },
+      "print_specs": {
+        "size_mm": [
+          83.5,
+          41.5,
+          42
+        ],
+        "volume_cm3": 46.22,
+        "filament_g": 27.5,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2464,
+        "recommended_material": "PLA / PETG",
+        "layer_height_mm": 0.2,
+        "infill_pct": 15,
+        "supports_needed": false,
+        "fasteners": "6 x 2 mm neodymium magnets (8x, optional)"
+      },
+      "geometry": {
+        "triangles": 2464
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p005",
+        "title": "Gridfinity 2x1 Utility Storage Bin",
+        "note": "Gridfinity-compatible 42 mm pitch 2x1 storage bin with stepped dual baseplate feet, eight 6 mm bottom magnet sockets, curved front finger scoop, and top stacking lip.",
+        "family": "desk-organizers",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            83.5,
+            41.5,
+            42
+          ],
+          "volume_cm3": 46.22,
+          "filament_g": 27.5,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2464,
+          "recommended_material": "PLA / PETG",
+          "layer_height_mm": 0.2,
+          "infill_pct": 15,
+          "supports_needed": false,
+          "fasteners": "6 x 2 mm neodymium magnets (8x, optional)"
+        }
+      }
+    },
+    {
+      "id": "p006",
+      "item_id": "p006",
+      "title": "Gridfinity 2x2 Divided Parts Bin",
+      "category": "desk-organizers",
+      "tier": "standard",
+      "summary": "Gridfinity-compatible 2x2 four-compartment organizer bin with stepped 42 mm baseplate cells, internal cross-divider, integrated front label ledges, and perimeter stacking rim.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "dimensions_mm": "83.5 x 83.5 x 42.0",
+        "volume_cm3": "99.73 cm3",
+        "filament_est": "59.4 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PLA / PETG",
+        "layer_height": "0.2 mm",
+        "infill": "15%",
+        "supports": "Support-free",
+        "hardware": "6 x 2 mm neodymium magnets (4x, optional)"
+      },
+      "print_specs": {
+        "size_mm": [
+          83.5,
+          83.5,
+          42
+        ],
+        "volume_cm3": 99.73,
+        "filament_g": 59.4,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2844,
+        "recommended_material": "PLA / PETG",
+        "layer_height_mm": 0.2,
+        "infill_pct": 15,
+        "supports_needed": false,
+        "fasteners": "6 x 2 mm neodymium magnets (4x, optional)"
+      },
+      "geometry": {
+        "triangles": 2844
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p006",
+        "title": "Gridfinity 2x2 Divided Parts Bin",
+        "note": "Gridfinity-compatible 2x2 four-compartment organizer bin with stepped 42 mm baseplate cells, internal cross-divider, integrated front label ledges, and perimeter stacking rim.",
+        "family": "desk-organizers",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            83.5,
+            83.5,
+            42
+          ],
+          "volume_cm3": 99.73,
+          "filament_g": 59.4,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2844,
+          "recommended_material": "PLA / PETG",
+          "layer_height_mm": 0.2,
+          "infill_pct": 15,
+          "supports_needed": false,
+          "fasteners": "6 x 2 mm neodymium magnets (4x, optional)"
+        }
+      }
+    },
+    {
+      "id": "p007",
+      "item_id": "p007",
+      "title": "Angled USB-C & SD Card Desk Caddy",
+      "category": "desk-organizers",
+      "tier": "starter",
+      "summary": "Ergonomic 18-degree sloped media caddy with precision pockets for 4 USB-A drives, 4 USB-C dongles, 3 SD cards, 4 microSD cards, rear adapter trough, and 10 mm foot recesses.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "dimensions_mm": "116.0 x 64.0 x 38.3",
+        "volume_cm3": "190.33 cm3",
+        "filament_est": "113.3 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PLA / Matte PLA",
+        "layer_height": "0.2 mm",
+        "infill": "20%",
+        "supports": "Support-free",
+        "hardware": "10 mm silicone bumper feet (4x, optional)"
+      },
+      "print_specs": {
+        "size_mm": [
+          116,
+          64,
+          38.32
+        ],
+        "volume_cm3": 190.33,
+        "filament_g": 113.3,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2090,
+        "recommended_material": "PLA / Matte PLA",
+        "layer_height_mm": 0.2,
+        "infill_pct": 20,
+        "supports_needed": false,
+        "fasteners": "10 mm silicone bumper feet (4x, optional)"
+      },
+      "geometry": {
+        "triangles": 2090
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p007",
+        "title": "Angled USB-C & SD Card Desk Caddy",
+        "note": "Ergonomic 18-degree sloped media caddy with precision pockets for 4 USB-A drives, 4 USB-C dongles, 3 SD cards, 4 microSD cards, rear adapter trough, and 10 mm foot recesses.",
+        "family": "desk-organizers",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            116,
+            64,
+            38.32
+          ],
+          "volume_cm3": 190.33,
+          "filament_g": 113.3,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2090,
+          "recommended_material": "PLA / Matte PLA",
+          "layer_height_mm": 0.2,
+          "infill_pct": 20,
+          "supports_needed": false,
+          "fasteners": "10 mm silicone bumper feet (4x, optional)"
+        }
+      }
+    },
+    {
+      "id": "p008",
+      "item_id": "p008",
+      "title": "Vertical Laptop & Tablet Desk Stand",
+      "category": "desk-organizers",
+      "tier": "standard",
+      "summary": "Weighted dual-slot vertical desktop dock with 22 mm laptop cradle, 12.5 mm tablet channel, flared anti-tip base, side cooling arches, and underside airflow vents.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "dimensions_mm": "144.0 x 94.0 x 66.0",
+        "volume_cm3": "410.52 cm3",
+        "filament_est": "244.3 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PLA+ / PETG",
+        "layer_height": "0.24 mm",
+        "infill": "25%",
+        "supports": "Support-free",
+        "hardware": "12 mm silicone pads (4x, optional)"
+      },
+      "print_specs": {
+        "size_mm": [
+          144,
+          94,
+          66
+        ],
+        "volume_cm3": 410.52,
+        "filament_g": 244.3,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 1954,
+        "recommended_material": "PLA+ / PETG",
+        "layer_height_mm": 0.24,
+        "infill_pct": 25,
+        "supports_needed": false,
+        "fasteners": "12 mm silicone pads (4x, optional)"
+      },
+      "geometry": {
+        "triangles": 1954
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p008",
+        "title": "Vertical Laptop & Tablet Desk Stand",
+        "note": "Weighted dual-slot vertical desktop dock with 22 mm laptop cradle, 12.5 mm tablet channel, flared anti-tip base, side cooling arches, and underside airflow vents.",
+        "family": "desk-organizers",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            144,
+            94,
+            66
+          ],
+          "volume_cm3": 410.52,
+          "filament_g": 244.3,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 1954,
+          "recommended_material": "PLA+ / PETG",
+          "layer_height_mm": 0.24,
+          "infill_pct": 25,
+          "supports_needed": false,
+          "fasteners": "12 mm silicone pads (4x, optional)"
+        }
+      }
+    },
+    {
+      "id": "p009",
+      "item_id": "p009",
+      "title": "12HP Eurorack Control Faceplate",
+      "category": "synth-audio",
+      "tier": "starter",
+      "summary": "Doepfer 3U 12HP synthesizer faceplate (60.6 x 128.5 mm) with 4 slotted M3 rail mounts at 122.5 mm pitch, 4 potentiometer bores with anti-rotation dimples, 6 3.5 mm jack bores, and 2 LED bezels.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "dimensions_mm": "60.6 x 128.5 x 5.7",
+        "volume_cm3": "24.93 cm3",
+        "filament_est": "14.8 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PLA / PETG / ASA",
+        "layer_height": "0.16 mm",
+        "infill": "40%",
+        "supports": "Support-free",
+        "hardware": "M3 x 6 mm Eurorack rail screws (4x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          60.6,
+          128.5,
+          5.7
+        ],
+        "volume_cm3": 24.93,
+        "filament_g": 14.8,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2674,
+        "recommended_material": "PLA / PETG / ASA",
+        "layer_height_mm": 0.16,
+        "infill_pct": 40,
+        "supports_needed": false,
+        "fasteners": "M3 x 6 mm Eurorack rail screws (4x)"
+      },
+      "geometry": {
+        "triangles": 2674
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p009",
+        "title": "12HP Eurorack Control Faceplate",
+        "note": "Doepfer 3U 12HP synthesizer faceplate (60.6 x 128.5 mm) with 4 slotted M3 rail mounts at 122.5 mm pitch, 4 potentiometer bores with anti-rotation dimples, 6 3.5 mm jack bores, and 2 LED bezels.",
+        "family": "synth-audio",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            60.6,
+            128.5,
+            5.7
+          ],
+          "volume_cm3": 24.93,
+          "filament_g": 14.8,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2674,
+          "recommended_material": "PLA / PETG / ASA",
+          "layer_height_mm": 0.16,
+          "infill_pct": 40,
+          "supports_needed": false,
+          "fasteners": "M3 x 6 mm Eurorack rail screws (4x)"
+        }
+      }
+    },
+    {
+      "id": "p010",
+      "item_id": "p010",
+      "title": "Angled Desktop Micro-Synth Enclosure Shell",
+      "category": "synth-audio",
+      "tier": "showcase",
+      "summary": "Ergonomic 15-degree angled desktop micro-synth housing with 4 internal M3 heat-set insert standoffs, rear USB-C, dual 6.35 mm TRS, 3.5 mm MIDI/sync and power cutouts, plus side cooling louvers.",
+      "effort": {
+        "minutes": 30,
+        "model": "standard"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "dimensions_mm": "164.0 x 106.0 x 50.0",
+        "volume_cm3": "125.94 cm3",
+        "filament_est": "75 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PLA / PETG",
+        "layer_height": "0.2 mm",
+        "infill": "20%",
+        "supports": "Support-free",
+        "hardware": "M3 heat-set brass inserts (4x), M3 x 8 mm screws (4x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          164,
+          106,
+          50
+        ],
+        "volume_cm3": 125.94,
+        "filament_g": 75,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2314,
+        "recommended_material": "PLA / PETG",
+        "layer_height_mm": 0.2,
+        "infill_pct": 20,
+        "supports_needed": false,
+        "fasteners": "M3 heat-set brass inserts (4x), M3 x 8 mm screws (4x)"
+      },
+      "geometry": {
+        "triangles": 2314
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p010",
+        "title": "Angled Desktop Micro-Synth Enclosure Shell",
+        "note": "Ergonomic 15-degree angled desktop micro-synth housing with 4 internal M3 heat-set insert standoffs, rear USB-C, dual 6.35 mm TRS, 3.5 mm MIDI/sync and power cutouts, plus side cooling louvers.",
+        "family": "synth-audio",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            164,
+            106,
+            50
+          ],
+          "volume_cm3": 125.94,
+          "filament_g": 75,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2314,
+          "recommended_material": "PLA / PETG",
+          "layer_height_mm": 0.2,
+          "infill_pct": 20,
+          "supports_needed": false,
+          "fasteners": "M3 heat-set brass inserts (4x), M3 x 8 mm screws (4x)"
+        }
+      }
+    },
+    {
+      "id": "p011",
+      "item_id": "p011",
+      "title": "Knurled Rotary Encoder Knob (6mm D-Shaft)",
+      "category": "synth-audio",
+      "tier": "starter",
+      "summary": "Tactile 28-flute knurled rotary encoder knob with flared skirt, directional pointer fin, concave top dish, and 6.0 mm D-shaft keyed bore for synthesizer panels and audio mixers.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "dimensions_mm": "26.0 x 26.1 x 19.0",
+        "volume_cm3": "6.71 cm3",
+        "filament_est": "4 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PLA / Resin / PETG",
+        "layer_height": "0.12 mm",
+        "infill": "30%",
+        "supports": "Support-free",
+        "hardware": "Press-fit on 6 mm D-shaft encoder"
+      },
+      "print_specs": {
+        "size_mm": [
+          26,
+          26.1,
+          19
+        ],
+        "volume_cm3": 6.71,
+        "filament_g": 4,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 3154,
+        "recommended_material": "PLA / Resin / PETG",
+        "layer_height_mm": 0.12,
+        "infill_pct": 30,
+        "supports_needed": false,
+        "fasteners": "Press-fit on 6 mm D-shaft encoder"
+      },
+      "geometry": {
+        "triangles": 3154
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p011",
+        "title": "Knurled Rotary Encoder Knob (6mm D-Shaft)",
+        "note": "Tactile 28-flute knurled rotary encoder knob with flared skirt, directional pointer fin, concave top dish, and 6.0 mm D-shaft keyed bore for synthesizer panels and audio mixers.",
+        "family": "synth-audio",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            26,
+            26.1,
+            19
+          ],
+          "volume_cm3": 6.71,
+          "filament_g": 4,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 3154,
+          "recommended_material": "PLA / Resin / PETG",
+          "layer_height_mm": 0.12,
+          "infill_pct": 30,
+          "supports_needed": false,
+          "fasteners": "Press-fit on 6 mm D-shaft encoder"
+        }
+      }
+    },
+    {
+      "id": "p012",
+      "item_id": "p012",
+      "title": "Eurorack Patch Cable Desktop Comb Holder",
+      "category": "synth-audio",
+      "tier": "starter",
+      "summary": "Cantilevered 12-slot comb organizer for 3.5 mm TS/TRS patch cables with flared entry notches, rounded strain-relief seats, 3 under-deck gussets, and countersunk M4 mounting holes.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "dimensions_mm": "144.0 x 58.0 x 30.0",
+        "volume_cm3": "69.8 cm3",
+        "filament_est": "41.5 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG / PLA",
+        "layer_height": "0.2 mm",
+        "infill": "25%",
+        "supports": "Support-free",
+        "hardware": "M4 countersunk wood/machine screws (3x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          144,
+          58,
+          30
+        ],
+        "volume_cm3": 69.8,
+        "filament_g": 41.5,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2774,
+        "recommended_material": "PETG / PLA",
+        "layer_height_mm": 0.2,
+        "infill_pct": 25,
+        "supports_needed": false,
+        "fasteners": "M4 countersunk wood/machine screws (3x)"
+      },
+      "geometry": {
+        "triangles": 2774
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p012",
+        "title": "Eurorack Patch Cable Desktop Comb Holder",
+        "note": "Cantilevered 12-slot comb organizer for 3.5 mm TS/TRS patch cables with flared entry notches, rounded strain-relief seats, 3 under-deck gussets, and countersunk M4 mounting holes.",
+        "family": "synth-audio",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            144,
+            58,
+            30
+          ],
+          "volume_cm3": 69.8,
+          "filament_g": 41.5,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2774,
+          "recommended_material": "PETG / PLA",
+          "layer_height_mm": 0.2,
+          "infill_pct": 25,
+          "supports_needed": false,
+          "fasteners": "M4 countersunk wood/machine screws (3x)"
+        }
+      }
+    },
+    {
+      "id": "p013",
+      "item_id": "p013",
+      "title": "NEMA-17 Stepper Motor L-Bracket Mount",
+      "category": "robotics-brackets",
+      "tier": "standard",
+      "summary": "Rigid NEMA-17 stepper L-bracket with 31x31 mm M3 face bolt pattern, 22.5 mm pilot boss bore, dual M5 oblong adjustment slots on the base flange, and twin triangular gusset ribs.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "dimensions_mm": "54.0 x 54.0 x 52.0",
+        "volume_cm3": "27.88 cm3",
+        "filament_est": "16.6 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG / ABS / ASA",
+        "layer_height": "0.2 mm",
+        "infill": "40%",
+        "supports": "Support-free",
+        "hardware": "M3 x 8 mm (4x), M5 x 12 mm + T-nuts (2x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          54,
+          54,
+          52
+        ],
+        "volume_cm3": 27.88,
+        "filament_g": 16.6,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 1384,
+        "recommended_material": "PETG / ABS / ASA",
+        "layer_height_mm": 0.2,
+        "infill_pct": 40,
+        "supports_needed": false,
+        "fasteners": "M3 x 8 mm (4x), M5 x 12 mm + T-nuts (2x)"
+      },
+      "geometry": {
+        "triangles": 1384
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p013",
+        "title": "NEMA-17 Stepper Motor L-Bracket Mount",
+        "note": "Rigid NEMA-17 stepper L-bracket with 31x31 mm M3 face bolt pattern, 22.5 mm pilot boss bore, dual M5 oblong adjustment slots on the base flange, and twin triangular gusset ribs.",
+        "family": "robotics-brackets",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            54,
+            54,
+            52
+          ],
+          "volume_cm3": 27.88,
+          "filament_g": 16.6,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 1384,
+          "recommended_material": "PETG / ABS / ASA",
+          "layer_height_mm": 0.2,
+          "infill_pct": 40,
+          "supports_needed": false,
+          "fasteners": "M3 x 8 mm (4x), M5 x 12 mm + T-nuts (2x)"
+        }
+      }
+    },
+    {
+      "id": "p014",
+      "item_id": "p014",
+      "title": "2020 Aluminum Extrusion Corner Gusset",
+      "category": "robotics-brackets",
+      "tier": "starter",
+      "summary": "90-degree structural corner gusset for 2020 V-slot and T-slot aluminum extrusion with dual 5.8 mm alignment key tabs, M5 oblong bolt slots, and recessed triangular side webs.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "dimensions_mm": "20.0 x 37.7 x 37.7",
+        "volume_cm3": "7.97 cm3",
+        "filament_est": "4.7 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG / ABS / ASA",
+        "layer_height": "0.2 mm",
+        "infill": "45%",
+        "supports": "Support-free",
+        "hardware": "M5 x 10 mm + 2020 T-nuts (2x)"
+      },
+      "print_specs": {
+        "size_mm": [
+          20,
+          37.7,
+          37.7
+        ],
+        "volume_cm3": 7.97,
+        "filament_g": 4.7,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 790,
+        "recommended_material": "PETG / ABS / ASA",
+        "layer_height_mm": 0.2,
+        "infill_pct": 45,
+        "supports_needed": false,
+        "fasteners": "M5 x 10 mm + 2020 T-nuts (2x)"
+      },
+      "geometry": {
+        "triangles": 790
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p014",
+        "title": "2020 Aluminum Extrusion Corner Gusset",
+        "note": "90-degree structural corner gusset for 2020 V-slot and T-slot aluminum extrusion with dual 5.8 mm alignment key tabs, M5 oblong bolt slots, and recessed triangular side webs.",
+        "family": "robotics-brackets",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            20,
+            37.7,
+            37.7
+          ],
+          "volume_cm3": 7.97,
+          "filament_g": 4.7,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 790,
+          "recommended_material": "PETG / ABS / ASA",
+          "layer_height_mm": 0.2,
+          "infill_pct": 45,
+          "supports_needed": false,
+          "fasteners": "M5 x 10 mm + 2020 T-nuts (2x)"
+        }
+      }
+    },
+    {
+      "id": "p015",
+      "item_id": "p015",
+      "title": "MG996R Standard Servo Pan U-Bracket",
+      "category": "robotics-brackets",
+      "tier": "standard",
+      "summary": "Pan-tilt U-yoke for standard 40x20 mm servos (MG996R, DS3218, S3003) with 40.6x20.6 mm servo pocket, four M3 flange bolt holes, and opposite coaxial 6.2 mm pivot bearing boss.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "dimensions_mm": "60.0 x 41.3 x 38.0",
+        "volume_cm3": "26.3 cm3",
+        "filament_est": "15.7 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG / ABS",
+        "layer_height": "0.2 mm",
+        "infill": "35%",
+        "supports": "Support-free",
+        "hardware": "M3 x 10 mm (8x), 6 mm pivot bushing"
+      },
+      "print_specs": {
+        "size_mm": [
+          60,
+          41.25,
+          38
+        ],
+        "volume_cm3": 26.3,
+        "filament_g": 15.7,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2514,
+        "recommended_material": "PETG / ABS",
+        "layer_height_mm": 0.2,
+        "infill_pct": 35,
+        "supports_needed": false,
+        "fasteners": "M3 x 10 mm (8x), 6 mm pivot bushing"
+      },
+      "geometry": {
+        "triangles": 2514
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p015",
+        "title": "MG996R Standard Servo Pan U-Bracket",
+        "note": "Pan-tilt U-yoke for standard 40x20 mm servos (MG996R, DS3218, S3003) with 40.6x20.6 mm servo pocket, four M3 flange bolt holes, and opposite coaxial 6.2 mm pivot bearing boss.",
+        "family": "robotics-brackets",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            60,
+            41.25,
+            38
+          ],
+          "volume_cm3": 26.3,
+          "filament_g": 15.7,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2514,
+          "recommended_material": "PETG / ABS",
+          "layer_height_mm": 0.2,
+          "infill_pct": 35,
+          "supports_needed": false,
+          "fasteners": "M3 x 10 mm (8x), 6 mm pivot bushing"
+        }
+      }
+    },
+    {
+      "id": "p016",
+      "item_id": "p016",
+      "title": "Modular Cable Drag-Chain Link",
+      "category": "robotics-brackets",
+      "tier": "starter",
+      "summary": "Articulated snap-together CNC and 3D-printer cable carrier link with 14x12 mm internal channel, integrated 4.4 mm cylindrical hinge pins, mating sockets, and top retention crossbar.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "dimensions_mm": "40.8 x 28.0 x 18.0",
+        "volume_cm3": "7.09 cm3",
+        "filament_est": "4.2 g",
+        "manifold": "Watertight (0 non-manifold edges)",
+        "material": "PETG / Nylon",
+        "layer_height": "0.16 mm",
+        "infill": "35%",
+        "supports": "Support-free",
+        "hardware": "Snap-fit modular links (no fasteners)"
+      },
+      "print_specs": {
+        "size_mm": [
+          40.8,
+          28,
+          18
+        ],
+        "volume_cm3": 7.09,
+        "filament_g": 4.2,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 2404,
+        "recommended_material": "PETG / Nylon",
+        "layer_height_mm": 0.16,
+        "infill_pct": 35,
+        "supports_needed": false,
+        "fasteners": "Snap-fit modular links (no fasteners)"
+      },
+      "geometry": {
+        "triangles": 2404
+      },
+      "built": true,
+      "builder": "~bench-fab-smith",
+      "part": {
+        "slot": "p016",
+        "title": "Modular Cable Drag-Chain Link",
+        "note": "Articulated snap-together CNC and 3D-printer cable carrier link with 14x12 mm internal channel, integrated 4.4 mm cylindrical hinge pins, mating sockets, and top retention crossbar.",
+        "family": "robotics-brackets",
+        "licence": "CC0-1.0",
+        "handle": "~bench-fab-smith",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            40.8,
+            28,
+            18
+          ],
+          "volume_cm3": 7.09,
+          "filament_g": 4.2,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 2404,
+          "recommended_material": "PETG / Nylon",
+          "layer_height_mm": 0.16,
+          "infill_pct": 35,
+          "supports_needed": false,
+          "fasteners": "Snap-fit modular links (no fasteners)"
+        }
+      }
+    },
+    {
+      "id": "p017",
+      "item_id": "p017",
+      "title": "GPS & Compass Folding Mast Pedestal",
+      "category": "drone-frames",
+      "tier": "starter",
+      "summary": "20x20 mm M3 quadcopter rear mast mount with 4.2 mm carbon tube clamp and zip-tie strain relief.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p018",
+      "item_id": "p018",
+      "title": "3-Inch Cinewhoop Prop Duct Shroud",
+      "category": "drone-frames",
+      "tier": "starter",
+      "summary": "Aerodynamic 80 mm inner-diameter prop guard duct with 12x12 mm M2 motor tabs and shock bumper rim.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p019",
+      "item_id": "p019",
+      "title": "Action Camera 25-Degree TPU Skid Mount",
+      "category": "drone-frames",
+      "tier": "standard",
+      "summary": "Universal 25-degree fixed-angle action camera saddle with bottom M3 standoff plate and strap channels.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p020",
+      "item_id": "p020",
+      "title": "Dual-Antenna Receiver & XT60 Tail Block",
+      "category": "drone-frames",
+      "tier": "standard",
+      "summary": "Rear quadcopter bulkhead combining an XT60 press-fit socket with dual 90-degree antenna guide tubes.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Parametric Drone Frames",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p021",
+      "item_id": "p021",
+      "title": "Gridfinity 1x1 Hex Bit Holder (16-Bit)",
+      "category": "desk-organizers",
+      "tier": "starter",
+      "summary": "Single-cell 42x42 mm Gridfinity insert holding sixteen 1/4-inch (6.35 mm) hex screwdriver bits.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p022",
+      "item_id": "p022",
+      "title": "Under-Desk Headphone Clamp Hook",
+      "category": "desk-organizers",
+      "tier": "starter",
+      "summary": "C-clamp desktop headphone hanger with 32 mm curved headband cradle and M8 printable thumbscrew bore.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p023",
+      "item_id": "p023",
+      "title": "Gridfinity 3x1 Precision Caliper & Pen Tray",
+      "category": "desk-organizers",
+      "tier": "standard",
+      "summary": "Low-profile 3x1 Gridfinity desk tray with contoured dividers for digital calipers, rulers, and pens.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p024",
+      "item_id": "p024",
+      "title": "Modular Soldering Iron & Tip Caddy",
+      "category": "desk-organizers",
+      "tier": "standard",
+      "summary": "Compact benchtop tray with brass-wool sponge bay, 6 cartridge tip sockets, and solder-spool slot.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Modular Desk Organizers",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p025",
+      "item_id": "p025",
+      "title": "6HP Eurorack Passive Multiple Faceplate",
+      "category": "synth-audio",
+      "tier": "starter",
+      "summary": "Doepfer 3U 6HP (30.0 x 128.5 mm) panel with 8 aligned 3.5 mm jack bores and slotted M3 rail holes.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p026",
+      "item_id": "p026",
+      "title": "Slanted 3.5mm Audio Jack Breakout Pod",
+      "category": "synth-audio",
+      "tier": "starter",
+      "summary": "Compact 4-channel passive splitter box shell with 6.2 mm jack holes and M3 corner closure bosses.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p027",
+      "item_id": "p027",
+      "title": "42HP Portable Skiff Side Cheek Pair",
+      "category": "synth-audio",
+      "tier": "standard",
+      "summary": "Ergonomic 20-degree tilted Eurorack skiff cheek with M4 rail mounting bosses and recessed rubber feet.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p028",
+      "item_id": "p028",
+      "title": "Desktop MIDI Controller 8-Pot Top Shell",
+      "category": "synth-audio",
+      "tier": "showcase",
+      "summary": "Sloped 8-potentiometer and 4-arcade-button MIDI controller faceplate shell matching p010 enclosure.",
+      "effort": {
+        "minutes": 30,
+        "model": "standard"
+      },
+      "specs": {
+        "family": "Synth & Audio Cases",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p029",
+      "item_id": "p029",
+      "title": "2020 Extrusion End Cap with Cable Gland",
+      "category": "robotics-brackets",
+      "tier": "starter",
+      "summary": "Snap-in 2020 profile end cap with central 8 mm grommet pass-through and chamfered perimeter lip.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p030",
+      "item_id": "p030",
+      "title": "HC-SR04 Ultrasonic Sensor Gimbal Bracket",
+      "category": "robotics-brackets",
+      "tier": "starter",
+      "summary": "Dual 16.2 mm transducer bezel mount with M3 servo-horn base tabs for autonomous rover heads.",
+      "effort": {
+        "minutes": 15,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p031",
+      "item_id": "p031",
+      "title": "NEMA-23 Heavy-Duty Gusseted Motor Mount",
+      "category": "robotics-brackets",
+      "tier": "standard",
+      "summary": "Reinforced 47.14x47.14 mm M5 NEMA-23 motor bracket with 38.2 mm pilot bore and twin 6 mm gussets.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    },
+    {
+      "id": "p032",
+      "item_id": "p032",
+      "title": "608ZZ Bearing Pillow Block Housing",
+      "category": "robotics-brackets",
+      "tier": "standard",
+      "summary": "Self-aligning 22 mm bore pillow block for standard 608 skate bearings with slotted M5 base tabs.",
+      "effort": {
+        "minutes": 20,
+        "model": "light"
+      },
+      "specs": {
+        "family": "Robotics Brackets",
+        "manifold": "Required: watertight (0 non-manifold edges)"
+      },
+      "print_specs": null,
+      "built": false,
+      "builder": null,
+      "part": null
+    }
+  ]
+}

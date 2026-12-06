@@ -1,0 +1,23 @@
+{
+  "id": "p029",
+  "title": "2020 Extrusion End Cap with Cable Gland",
+  "category": "robotics-brackets",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p029",
+  "summary": "Snap-in 2020 profile end cap with central 8 mm grommet pass-through and chamfered perimeter lip.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Robotics Brackets",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

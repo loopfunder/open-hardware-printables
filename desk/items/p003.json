@@ -1,0 +1,31 @@
+{
+  "id": "p003",
+  "title": "5-Inch Quadcopter Motor Arm Strut",
+  "category": "drone-frames",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p003",
+  "summary": "Tapered 6 mm motor arm strut with 16x16 to 19x19 mm radial M3 brushless motor slots, 8.2 mm C-clip relief bore, recessed I-beam truss pockets, and dual M3 root bolt holes.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Parametric Drone Frames",
+    "dimensions_mm": "112.0 x 28.0 x 6.0",
+    "volume_cm3": "11.44 cm3",
+    "filament_est": "6.8 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PETG / Nylon-CF",
+    "layer_height": "0.16 mm",
+    "infill": "50%",
+    "supports": "Support-free",
+    "hardware": "M3 x 10 mm (6x)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

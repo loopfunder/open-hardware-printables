@@ -1,0 +1,31 @@
+{
+  "id": "p011",
+  "title": "Knurled Rotary Encoder Knob (6mm D-Shaft)",
+  "category": "synth-audio",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p011",
+  "summary": "Tactile 28-flute knurled rotary encoder knob with flared skirt, directional pointer fin, concave top dish, and 6.0 mm D-shaft keyed bore for synthesizer panels and audio mixers.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "dimensions_mm": "26.0 x 26.1 x 19.0",
+    "volume_cm3": "6.71 cm3",
+    "filament_est": "4 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PLA / Resin / PETG",
+    "layer_height": "0.12 mm",
+    "infill": "30%",
+    "supports": "Support-free",
+    "hardware": "Press-fit on 6 mm D-shaft encoder"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

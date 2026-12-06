@@ -1,0 +1,31 @@
+{
+  "id": "p009",
+  "title": "12HP Eurorack Control Faceplate",
+  "category": "synth-audio",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p009",
+  "summary": "Doepfer 3U 12HP synthesizer faceplate (60.6 x 128.5 mm) with 4 slotted M3 rail mounts at 122.5 mm pitch, 4 potentiometer bores with anti-rotation dimples, 6 3.5 mm jack bores, and 2 LED bezels.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "dimensions_mm": "60.6 x 128.5 x 5.7",
+    "volume_cm3": "24.93 cm3",
+    "filament_est": "14.8 g",
+    "manifold": "Watertight (0 non-manifold edges)",
+    "material": "PLA / PETG / ASA",
+    "layer_height": "0.16 mm",
+    "infill": "40%",
+    "supports": "Support-free",
+    "hardware": "M3 x 6 mm Eurorack rail screws (4x)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

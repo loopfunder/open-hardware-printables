@@ -1,0 +1,28 @@
+{
+  "slot": "p005",
+  "title": "Gridfinity 2x1 Utility Storage Bin",
+  "note": "Gridfinity-compatible 42 mm pitch 2x1 storage bin with stepped dual baseplate feet, eight 6 mm bottom magnet sockets, curved front finger scoop, and top stacking lip.",
+  "family": "desk-organizers",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      83.5,
+      41.5,
+      42
+    ],
+    "volume_cm3": 46.22,
+    "filament_g": 27.5,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 2464,
+    "recommended_material": "PLA / PETG",
+    "layer_height_mm": 0.2,
+    "infill_pct": 15,
+    "supports_needed": false,
+    "fasteners": "6 x 2 mm neodymium magnets (8x, optional)"
+  }
+}

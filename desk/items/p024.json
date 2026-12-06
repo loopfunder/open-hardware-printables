@@ -1,0 +1,23 @@
+{
+  "id": "p024",
+  "title": "Modular Soldering Iron & Tip Caddy",
+  "category": "desk-organizers",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p024",
+  "summary": "Compact benchtop tray with brass-wool sponge bay, 6 cartridge tip sockets, and solder-spool slot.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Modular Desk Organizers",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

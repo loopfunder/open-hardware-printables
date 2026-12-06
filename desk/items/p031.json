@@ -1,0 +1,23 @@
+{
+  "id": "p031",
+  "title": "NEMA-23 Heavy-Duty Gusseted Motor Mount",
+  "category": "robotics-brackets",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p031",
+  "summary": "Reinforced 47.14x47.14 mm M5 NEMA-23 motor bracket with 38.2 mm pilot bore and twin 6 mm gussets.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Robotics Brackets",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

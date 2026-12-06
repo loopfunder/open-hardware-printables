@@ -1,0 +1,23 @@
+{
+  "id": "p025",
+  "title": "6HP Eurorack Passive Multiple Faceplate",
+  "category": "synth-audio",
+  "tier": "starter",
+  "points": 3,
+  "slot_path": "parts/p025",
+  "summary": "Doepfer 3U 6HP (30.0 x 128.5 mm) panel with 8 aligned 3.5 mm jack bores and slotted M3 rail holes.",
+  "effort": {
+    "minutes": 15,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

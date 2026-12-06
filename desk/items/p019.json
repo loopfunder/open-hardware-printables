@@ -1,0 +1,23 @@
+{
+  "id": "p019",
+  "title": "Action Camera 25-Degree TPU Skid Mount",
+  "category": "drone-frames",
+  "tier": "standard",
+  "points": 4,
+  "slot_path": "parts/p019",
+  "summary": "Universal 25-degree fixed-angle action camera saddle with bottom M3 standoff plate and strap channels.",
+  "effort": {
+    "minutes": 20,
+    "model": "light"
+  },
+  "specs": {
+    "family": "Parametric Drone Frames",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}

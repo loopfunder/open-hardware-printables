@@ -1,0 +1,28 @@
+{
+  "slot": "p010",
+  "title": "Angled Desktop Micro-Synth Enclosure Shell",
+  "note": "Ergonomic 15-degree angled desktop micro-synth housing with 4 internal M3 heat-set insert standoffs, rear USB-C, dual 6.35 mm TRS, 3.5 mm MIDI/sync and power cutouts, plus side cooling louvers.",
+  "family": "synth-audio",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      164,
+      106,
+      50
+    ],
+    "volume_cm3": 125.94,
+    "filament_g": 75,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 2314,
+    "recommended_material": "PLA / PETG",
+    "layer_height_mm": 0.2,
+    "infill_pct": 20,
+    "supports_needed": false,
+    "fasteners": "M3 heat-set brass inserts (4x), M3 x 8 mm screws (4x)"
+  }
+}

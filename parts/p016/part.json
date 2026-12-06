@@ -1,0 +1,28 @@
+{
+  "slot": "p016",
+  "title": "Modular Cable Drag-Chain Link",
+  "note": "Articulated snap-together CNC and 3D-printer cable carrier link with 14x12 mm internal channel, integrated 4.4 mm cylindrical hinge pins, mating sockets, and top retention crossbar.",
+  "family": "robotics-brackets",
+  "licence": "CC0-1.0",
+  "handle": "~bench-fab-smith",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      40.8,
+      28,
+      18
+    ],
+    "volume_cm3": 7.09,
+    "filament_g": 4.2,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 2404,
+    "recommended_material": "PETG / Nylon",
+    "layer_height_mm": 0.16,
+    "infill_pct": 35,
+    "supports_needed": false,
+    "fasteners": "Snap-fit modular links (no fasteners)"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "p028",
+  "title": "Desktop MIDI Controller 8-Pot Top Shell",
+  "category": "synth-audio",
+  "tier": "showcase",
+  "points": 6,
+  "slot_path": "parts/p028",
+  "summary": "Sloped 8-potentiometer and 4-arcade-button MIDI controller faceplate shell matching p010 enclosure.",
+  "effort": {
+    "minutes": 30,
+    "model": "standard"
+  },
+  "specs": {
+    "family": "Synth & Audio Cases",
+    "manifold": "Required: watertight (0 non-manifold edges)"
+  },
+  "needs": [
+    "watertight manifold mesh (0 non-manifold edges, positive volume)",
+    "real-world mm dimensions grounded at z = 0",
+    "shared kit/materials PBR textures only",
+    "3-file bundle: build.py + part.gltf + part.json (CC0-1.0)"
+  ]
+}
