@@ -1,0 +1,32 @@
+{
+  "slot": "p017",
+  "title": "GPS & Compass Folding Mast Pedestal",
+  "note": "Print-in-place folding GPS/compass mast pedestal for a 20x20 mm M3 stack: counterbored 3.3 mm stack holes, 4 mm hinge clevis with M3 pivot bore and nylock hex pocket, upright stop wall with cable notch and gusset ribs, twin zip-tie strain-relief slots and a lead pass-through. The swing arm carries a 4.2 mm split-collar clamp for a 4 mm carbon mast tube with two M2 pinch screws and a zip-tie groove; it prints folded flat with 0.4 mm hinge clearance and swings 90 degrees up against the stop wall.",
+  "family": "drone-frames",
+  "licence": "CC0-1.0",
+  "handle": "~studio-vet-gamma-r2",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      29,
+      67,
+      16
+    ],
+    "deployed_height_mm": 33.5,
+    "volume_cm3": 8.9,
+    "filament_g": 5.3,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 5004,
+    "bodies": 2,
+    "print_in_place_clearance_mm": 0.4,
+    "hinge_travel_deg": 90,
+    "recommended_material": "PETG / PETG-CF",
+    "layer_height_mm": 0.2,
+    "infill_pct": 40,
+    "supports_needed": false,
+    "fasteners": "M3 x 8 mm socket head (4x) for the stack, M3 x 25 mm + M3 nylock nut (hinge), M2 x 8 mm (2x) pinch screws, 2.5 mm zip ties (2x)"
+  }
+}
