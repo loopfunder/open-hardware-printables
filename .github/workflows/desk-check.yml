@@ -101,6 +101,39 @@ jobs:
             --mode docker
           echo "::$stop::"
 
+      - name: Cache Blender 5.3.0 for rebuild parity and STL verification
+        uses: actions/cache@v4
+        with:
+          path: /tmp/blender-5.3.0-linux-x64
+          key: blender-linux-x64-5.3.0-dacb8264197a
+
+      - name: Verify build.py rebuild parity and watertight STL export
+        run: |
+          set -euo pipefail
+          stop="$(openssl rand -hex 16)"
+          echo "::stop-commands::$stop"
+          unset GITHUB_TOKEN GITHUB_STEP_SUMMARY GITHUB_ENV GITHUB_PATH GITHUB_OUTPUT
+          if [ -f "$RUNNER_TEMP/scratch/input/build.py" ] && [ -f "$RUNNER_TEMP/scratch/input/part.gltf" ]; then
+            BLENDER_DIR="/tmp/blender-5.3.0-linux-x64"
+            BLENDER_BIN="$BLENDER_DIR/blender"
+            BLENDER_URL="https://download.blender.org/release/Blender5.3/blender-5.3.0-linux-x64.tar.xz"
+            BLENDER_SHA="dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05"
+            if [ ! -x "$BLENDER_BIN" ]; then
+              curl -fsSL --retry 2 --max-time 180 "$BLENDER_URL" -o /tmp/blender.tar.xz
+              echo "$BLENDER_SHA  /tmp/blender.tar.xz" | sha256sum -c -
+              tar -xf /tmp/blender.tar.xz -C /tmp
+              rm -f /tmp/blender.tar.xz
+            fi
+            python3 base/tools/desk-check/ast-check.py "$RUNNER_TEMP/scratch/input/build.py"
+            timeout --signal=KILL 120s "$BLENDER_BIN" -b --factory-startup --disable-autoexec -noaudio --python-exit-code 1 \
+              --python base/tools/build_part.py -- "$RUNNER_TEMP/scratch/input" --out "$RUNNER_TEMP/scratch/rebuilt.gltf"
+            python3 base/tools/desk-check/rebuild-compare.py \
+              "$RUNNER_TEMP/scratch/input/part.gltf" "$RUNNER_TEMP/scratch/rebuilt.gltf"
+            timeout --signal=KILL 120s "$BLENDER_BIN" -b --factory-startup --disable-autoexec -noaudio --python-exit-code 1 \
+              --python base/tools/remix/export_stl.py -- "$RUNNER_TEMP/scratch/input/part.gltf" "$RUNNER_TEMP/scratch/part.stl"
+          fi
+          echo "::$stop::"
+
       - name: Verdict
         if: always()
         run: node base/tools/desk-check/final.mjs --out "$RUNNER_TEMP/scratch" --stage parametric-part --verify-gate --verify-sandbox
