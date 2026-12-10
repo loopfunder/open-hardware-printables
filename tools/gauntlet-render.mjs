@@ -21,8 +21,6 @@ const rubric = scoreSubmission(slotPath);
 console.log(`RUBRIC: ${rubric.score}/100 (${rubric.tier}) — preset studio_dramatic`);
 for (const tip of rubric.advice) console.log('  - ' + tip);
 
-if (false) process.exit(0);
-
 const gltfPath = statSync(slotPath).isDirectory() ? join(slotPath, 'part.gltf') : slotPath;
 const outDir = join(ROOT, '.gauntlet-out', basename(statSync(slotPath).isDirectory() ? slotPath : resolve(slotPath, '..')));
 mkdirSync(outDir, { recursive: true });
