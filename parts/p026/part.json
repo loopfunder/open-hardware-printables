@@ -1,0 +1,28 @@
+{
+  "slot": "p026",
+  "title": "Slanted 3.5 mm Breakout Pod · Four Channels",
+  "note": "One-piece 12° shell. Four 6.2 mm output bores on 20 mm centers and a fifth at the rear for the input. Print the face against the bed. Paint the recessed channel marks if desired. Check jack clearance before wiring. Bottom plate and electronics are separate.",
+  "family": "synth-audio",
+  "licence": "CC0-1.0",
+  "handle": "~loopfunder-team",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      102.0,
+      52.0,
+      33.26
+    ],
+    "volume_cm3": 39.37,
+    "filament_g": 23.4,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 16976,
+    "recommended_material": "PETG or PLA",
+    "layer_height_mm": 0.2,
+    "infill_pct": 20,
+    "supports_needed": false,
+    "fasteners": "Four M3 × 10 mm thread-forming screws for plastic. Separate 102 × 52 × 2 mm flat closure, R7 corners, 3.4 mm clearance holes on an 86 × 36 mm grid."
+  }
+}
