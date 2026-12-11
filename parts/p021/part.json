@@ -1,0 +1,28 @@
+{
+  "slot": "p021",
+  "title": "Gridfinity 1×1 Hex Bit Holder · Sixteen Wells",
+  "note": "One-piece 42 mm grid insert with sixteen 6.70 mm across-flats wells, eased entries, a recessed 1/4 mark and four optional magnet pockets. Print foot down. Accent colors show optional paint or filament changes. Verify clearance on your printer.",
+  "family": "desk-organizers",
+  "licence": "CC0-1.0",
+  "handle": "~loopfunder-team",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      41.5,
+      41.5,
+      21.0
+    ],
+    "volume_cm3": 24.69,
+    "filament_g": 14.7,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 20116,
+    "recommended_material": "PLA or PETG",
+    "layer_height_mm": 0.2,
+    "infill_pct": 20,
+    "supports_needed": false,
+    "fasteners": "None required. Optional 6 × 2 mm disc magnets (4) in 6.2 × 2.2 mm pockets on 26 mm centers."
+  }
+}
