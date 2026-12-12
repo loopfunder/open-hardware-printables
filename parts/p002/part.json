@@ -18,7 +18,7 @@
     "filament_g": 12.6,
     "manifold": true,
     "non_manifold_edges": 0,
-    "stl_triangles": 2966,
+    "stl_triangles": 10050,
     "recommended_material": "PETG-CF / Carbon PLA",
     "layer_height_mm": 0.2,
     "infill_pct": 35,

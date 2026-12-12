@@ -1,21 +1,11 @@
-"""p017: GPS & Compass Folding Mast Pedestal (29 x 67 x 16 mm print bed footprint, folded flat).
+"""GPS & Compass Folding Mast Pedestal. Original by ~studio-vet-gamma-r2.
 
-Two interlocking shells printed in place, folded flat on the bed:
-
-* Pedestal (matte carbon PLA / PETG-CF): 29 x 33 x 3 mm base plate on a 20 x 20 mm M3 stack
-  pattern (3.3 mm clearance, 6.2 mm counterbores), a hinge clevis of two 4 mm ears with an
-  M3 pivot bore and an M3 nylock hex pocket, an upright stop wall with a cable notch, twin
-  zip-tie strain-relief slots and a cable pass-through.
-* Swing arm (signal orange PETG): 12 mm wide hinge knuckle (0.4 mm side clearance to the
-  ears) carrying a 4.2 mm split-collar socket for a 4 mm carbon mast tube, closed by two
-  M2 pinch screws.
-
-The arm is printed lying flat (folded). After printing, fit an M3 x 25 bolt and nylock nut
-through the clevis as a friction hinge and swing the arm 90 degrees up against the stop
-wall to deploy the mast.
+CC0 maintainer revision. Dimensions in mm. The glTF shows suggested finishes.
+The STL carries the same printable geometry without material assignments.
 """
+import bmesh
+import bpy
 import math
-
 from kit.lib.cad import (
     apply_bevel,
     bool_diff,
@@ -25,9 +15,264 @@ from kit.lib.cad import (
     make_cylinder,
     make_slot,
 )
+from kit.lib.materials import get_material
+from math import cos, pi, radians, sin, tau
 from mathutils import Matrix
 
-# Hinge geometry (mm). Pivot axis runs along X at Y = 0, Z = PIVOT_Z.
+
+ORANGE = "signal_orange_petg"
+CARBON = "matte_carbon_pla"
+SAND = "warm_sand_pla"
+SLATE = "slate_blue_pla"
+
+
+def polar(r, angle):
+    return r*cos(angle), r*sin(angle)
+
+
+def ring(r, n=48, phase=0):
+    return [polar(r,phase+tau*i/n) for i in range(n)]
+
+
+def rounded(w, h, r, n=7):
+    x, y = w/2-r, h/2-r
+    pts = []
+    for k,(cx,cy) in enumerate(((x,y),(-x,y),(-x,-y),(x,-y))):
+        for i in range(n+1):
+            u,v = polar(r,pi/2*(k+i/n))
+            pts.append((cx+u,cy+v))
+    return pts
+
+
+def move(path, x, y, a=0):
+    c,s = cos(a),sin(a)
+    return [(x+u*c-v*s,y+u*s+v*c) for u,v in path]
+
+
+def loft(name, sections, frame=lambda x,y,z: (x,y,z)):
+    """Close and orient equal-count cross sections in millimetres."""
+    vs,fs = [],[]
+    n = len(sections[0][1])
+    for h,path in sections:
+        if len(path) != n:
+            raise ValueError("Unequal ring lengths")
+        a = len(vs)
+        vs.extend(tuple(v*.001 for v in frame(x,y,h)) for x,y in path)
+        if a:
+            for i in range(n):
+                b,c = a+i,a+(i+1)%n
+                fs.append((b-n,c-n,c,b))
+    fs.append(list(reversed(range(n))))
+    fs.append(list(range(len(vs)-n,len(vs))))
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vs, [], fs)
+    bm = bmesh.new()
+    bm.from_mesh(mesh)
+    bmesh.ops.recalc_face_normals(bm,faces=bm.faces[:])
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.update()
+    ob = bpy.data.objects.new(name,mesh)
+    bpy.context.scene.collection.objects.link(ob)
+    return ob
+
+
+def sector(inner, outer, a0, a1, n=24):
+    return ([polar(outer,a0+(a1-a0)*i/n) for i in range(n+1)]
+            + [polar(inner,a0+(a1-a0)*i/n) for i in range(n,-1,-1)])
+
+
+def finish(obj, name, palette, paint, layer=.2, skins=()):
+    """Preserve single-colour STL relief and calibrate the glTF material preview."""
+    points = [v.co for v in obj.data.vertices]
+    ox,oy = [500*(min(p[i] for p in points)+max(p[i] for p in points)) for i in (0,1)]
+    oz = min(p.z for p in points)*1000
+    finalize_part(obj,name,palette[0],uv_scale=1)
+    for m in palette[1:]:
+        obj.data.materials.append(get_material(m,uv_scale=1))
+
+    if skins:
+        from kit.lib.cad import apply_box_uv, clean_and_verify_manifold
+        for axis,height,sign,marks in skins:
+            inlay(obj,axis,height,sign,marks,(ox,oy,oz))
+        clean_and_verify_manifold(obj)
+        apply_box_uv(obj)
+    # The 80 mm library tile contains a known number of simulated layers.
+    periods = {"matte_carbon_pla":48, "slate_blue_pla":52, "signal_orange_petg":56,
+               "warm_sand_pla":44, "anodized_gunmetal":12, "satin_brass":64}
+    uv = obj.data.uv_layers.active.data
+    mesh = obj.data
+    for f in mesh.polygons:
+        c = 1000*f.center
+        if not f.material_index:
+            f.material_index = paint(c.x+ox,c.y+oy,c.z+oz,f.normal)
+        pitch = .42 if abs(f.normal.z)>.85 else layer
+        scale = 80/(periods[palette[f.material_index]]*pitch)
+        for i in f.loop_indices:
+            uv[i].uv *= scale
+        f.use_smooth = True
+    bm = bmesh.new()
+    bm.from_mesh(mesh)
+    bm.normal_update()
+    for e in bm.edges:
+        a,b = e.link_faces
+        top = abs(a.normal.z)>.99998
+        adjacent = abs(b.normal.z)>.99998
+        e.smooth = top == adjacent and e.calc_face_angle() < radians(28)
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.update()
+    return obj
+
+
+def plate(width,thickness,corner):
+    """Flat display face on the bed, mounting ribs behind it."""
+    edge = min(.35,corner*.5)
+    profile = [(0,edge),(.17,.10),(.38,0),(thickness-.38,0),
+               (thickness-.17,.10),(thickness,edge)]
+    return loft("Panel",[(z,rounded(width-2*b,128.5-2*b,corner-b,8))
+                         for z,b in profile])
+
+
+def slot_shape(length, width, axis="Y", n=22):
+    r = width/2
+    half = [(length/2-r+r*cos(j*pi/n),r*sin(j*pi/n)) for j in range(-n//2,n//2+1)]
+    path = half+[(-x,-y) for x,y in half]
+    return path if axis=="X" else [(-y,x) for x,y in path]
+
+
+def inlay(obj, axis, level, sign, artwork, offset):
+    """Partition an existing flat skin into flush paint regions.
+
+    Boundary points are reused in place. The original solid retains its
+    exterior, openings, bedding face and the full thickness of each web.
+    """
+    from mathutils import Vector
+    from mathutils.geometry import delaunay_2d_cdt
+    bm = bmesh.new()
+    bm.from_mesh(obj.data)
+    bm.normal_update()
+    bm.verts.index_update()
+    i,j = (axis+1)%3,(axis+2)%3
+    plane = level-offset[axis]
+    faces = [f for f in bm.faces if sign*f.normal[axis]>.999999 and
+             all(abs(v.co[axis]*1000-plane)<.00006 for v in f.verts)]
+    if not faces:
+        raise ValueError("Missing paint surface")
+    region = set(faces)
+    bounds = [e for e in bm.edges if sum(1 for f in e.link_faces if f in region)==1]
+    rim = sorted({v for e in bounds for v in e.verts},key=lambda v:v.index)
+    ids = {v:k for k,v in enumerate(rim)}
+    uv = [Vector((v.co[i]*1000+offset[i],v.co[j]*1000+offset[j])) for v in rim]
+    edges = [tuple(ids[v] for v in e.verts) for e in bounds]
+    paths = []
+    for _,path in artwork:
+        signed = sum(a*d-b*c for (a,b),(c,d) in zip(path,path[1:]+path[:1]))
+        if signed<0:
+            path = path[::-1]
+        paths.append(list(range(len(uv),len(uv)+len(path))))
+        uv.extend(Vector(p) for p in path)
+    pts,_,tris,source,_,labels = delaunay_2d_cdt(uv,edges,paths,0,.00001)
+    segments = [(uv[a].x,uv[a].y,uv[b].x,uv[b].y) for a,b in edges]
+
+    def inside(x,y):
+        hit = False
+        for a,b,c,d in segments:
+            if (b>y)!=(d>y) and x<a+(c-a)*(y-b)/(d-b):
+                hit = not hit
+        return hit
+
+    bmesh.ops.delete(bm,geom=faces,context="FACES")
+    verts = {}
+    def vertex(index):
+        if index not in verts:
+            orig = [k for k in source[index] if k<len(rim)]
+            if orig:
+                verts[index] = rim[orig[0]]
+            else:
+                co = [0,0,0]
+                co[axis] = .001*plane
+                co[i] = .001*(pts[index].x-offset[i])
+                co[j] = .001*(pts[index].y-offset[j])
+                verts[index] = bm.verts.new(co)
+        return verts[index]
+
+    for tri,src in zip(tris,labels):
+        x = sum(pts[a].x for a in tri)/3
+        y = sum(pts[a].y for a in tri)/3
+        if inside(x,y):
+            f = bm.faces.new([vertex(k) for k in tri])
+            if src:
+                f.material_index = artwork[max(src)][0]
+    if not all(e.is_manifold for e in bm.edges):
+        raise ValueError("Paint touches an outside edge")
+    bmesh.ops.recalc_face_normals(bm,faces=bm.faces[:])
+    bm.to_mesh(obj.data)
+    bm.free()
+
+
+def outline(art, x, y, outer, inner, colour, fill=0, n=48):
+    art.extend([(colour,move(ring(outer,n),x,y)),(fill,move(ring(inner,n),x,y))])
+
+
+def deck_ink():
+    art = []
+    for sx in (-1,1):
+        x = sx*10
+        for y in (15,35):
+            outline(art,x,y,3.76,3.34,2)
+        for c,w,h in ((3,3.48,5.28),(0,2.48,4.28)):
+            art.append((c,move(slot_shape(h,w),sx*4.6,22)))
+        art.append((1,move(rounded(1.1,10,.5,6),x,25)))
+    for c,w,h in ((2,10.6,7.0),(0,9,5.4)):
+        art.append((c,move(slot_shape(w,h,"X"),0,29)))
+    for i in range(3):
+        art.append((3 if i==1 else 1,move(rounded(1.19,3.46,.54,6),(i-1)*2.55,35.75)))
+    return art
+
+
+def eye_ink():
+    art = []
+    outline(art,0,PIVOT_Z,4.72,3.68,2,n=64)
+    for j in range(4):
+        arc = sector(5.03,5.46,.1,pi/2-.1,20)
+        art.append((3,move(arc,0,PIVOT_Z,j*pi/2)))
+    return art
+
+
+def arm_ink():
+    art = []
+    for s in (-1,1):
+        x = s*3.02
+        for c,w,h in ((1,2.76,11.56),(0,1.36,10.15)):
+            art.append((c,move(rounded(w,h,w/2-.08,9),x,-17.94)))
+    for j in range(2):
+        art.append((3 if j else 1,move(rounded(8.72,1.03,.46,6),0,-5.90+2.31*j)))
+    return art
+
+
+def foot_tint(x,y,z,n):
+    if abs(z-2.0)<.004 and n.z>.99:
+        return 3
+    if abs(y)<4 and abs(n.x)>.999 and abs(x)<9.75:
+        return 3
+    if .05<abs(n.z)<.985:
+        return 1
+    return 0
+
+
+def arm_tint(x,y,z,n):
+    if -10.51<y<-7.49:
+        return 1
+    if abs(x-5)<.004 and n.x>.99:
+        return 3
+    if abs(x)<.51 and y<-11:
+        return 1
+    if .05<abs(n.z)<.985 and y<-1:
+        return 2
+    return 0
+
+
 PIVOT_Z = 6.5            # knuckle radius == pivot height, so the folded arm sits on the bed
 KNUCKLE_W = 12.0         # swing arm / knuckle width (X)
 SIDE_GAP = 0.4           # print-in-place clearance between knuckle and clevis ears
@@ -35,8 +280,6 @@ EAR_T = 4.0              # clevis ear thickness
 EAR_IN = KNUCKLE_W * 0.5 + SIDE_GAP
 EAR_OUT = EAR_IN + EAR_T
 FRONT_GAP = 0.4          # clearance between knuckle nose and stop wall / base plate
-
-# Base plate (20 x 20 mm M3 stack pattern)
 PLATE_T = 3.0
 PLATE_W = 29.0
 PLATE_Y0 = PIVOT_Z + FRONT_GAP          # 6.9 mm
@@ -45,12 +288,8 @@ STACK = 20.0
 STACK_Y = 25.0                          # stack pattern centre (holes at Y = 15 and 35)
 M3_CLEAR = 3.3
 M3_HEAD_CB = 6.2
-
-# Stop wall (arm rests against it when upright)
 WALL_T = 3.0
 WALL_H = 16.0
-
-# Swing arm + carbon tube clamp
 ARM_LEN = 27.0                          # from pivot to arm tip (along -Y when folded)
 TUBE_BORE = 4.2                         # 4 mm carbon tube + 0.2 mm print allowance
 TUBE_Z = 5.5                            # bore axis height when folded
@@ -208,8 +447,10 @@ def build_part():
     ped_off = (0.5 * (px0 + px1) - gx, 0.5 * (py0 + py1) - gy)
     arm_off = (0.5 * (ax0 + ax1) - gx, 0.5 * (ay0 + ay1) - gy)
 
-    finalize_part(pedestal, "GPSMastPedestal", "matte_carbon_pla", uv_scale=8.0)
-    finalize_part(arm, "GPSMastSwingArm", "signal_orange_petg", uv_scale=8.0)
+    finish(pedestal,"GPSMastPedestal",(CARBON,SLATE,ORANGE,SAND),foot_tint,
+           skins=[(2,3,1,deck_ink()),(0,EAR_OUT,1,eye_ink()),(0,-EAR_OUT,-1,eye_ink())])
+    finish(arm,"GPSMastSwingArm",(ORANGE,CARBON,SLATE,SAND),arm_tint,
+           skins=[(2,13,1,arm_ink())])
 
     # Restore both shells to their shared assembled frame (centred on the combined footprint)
     _translate(pedestal, ped_off[0], ped_off[1], 0.0)

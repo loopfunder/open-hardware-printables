@@ -18,7 +18,7 @@
     "filament_g": 7.4,
     "manifold": true,
     "non_manifold_edges": 0,
-    "stl_triangles": 1960,
+    "stl_triangles": 8162,
     "recommended_material": "PETG / TPU 95A",
     "layer_height_mm": 0.16,
     "infill_pct": 30,

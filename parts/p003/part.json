@@ -18,7 +18,7 @@
     "filament_g": 6.8,
     "manifold": true,
     "non_manifold_edges": 0,
-    "stl_triangles": 1920,
+    "stl_triangles": 8212,
     "recommended_material": "PETG / Nylon-CF",
     "layer_height_mm": 0.16,
     "infill_pct": 50,
