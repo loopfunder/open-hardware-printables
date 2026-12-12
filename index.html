@@ -5,13 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
   <title>Open Hardware Printables — Parametric 3D-Printable Library · Loopfunder Help Build</title>
-  <meta name="description" content="Explore parametric CC0-1.0 3D-printable open hardware parts built deterministically in Blender 5.3 with watertight STL, GLB, glTF, and USDZ exports.">
+  <meta name="description" content="Explore open hardware models for desks, synths, drones and robotics. Inspect each design in 3D, check dimensions and adapt its parametric Blender 5.3 source.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Open Hardware Printables">
   <meta property="og:title" content="Open Hardware Printables — Parametric 3D-Printable Library">
-  <meta property="og:description" content="Watertight CC0-1.0 parametric drone frames, Gridfinity organizers, Eurorack synth cases, and robotics brackets with 1-click STL, USDZ, and GLB downloads.">
+  <meta property="og:description" content="Explore a collection of CC0 hardware designs, from small parts bins to synth panels. Inspect the models in 3D and adapt the Blender source.">
   <meta property="og:image" content="https://loopfunder.github.io/open-hardware-printables/shots/cover.jpg">
-  <meta property="og:image:alt" content="Sixteen parametric 3D-printable open hardware parts arranged on a dark fabrication cutting mat">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="An eight-knob MIDI panel with three ivory buttons and one orange button, flanked by a Eurorack faceplate and a blue four-port audio pod.">
+  <meta name="twitter:image" content="https://loopfunder.github.io/open-hardware-printables/shots/cover.jpg">
+  <meta name="twitter:image:alt" content="An eight-knob MIDI panel with three ivory buttons and one orange button, flanked by a Eurorack faceplate and a blue four-port audio pod.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./src/style.css">
@@ -36,9 +41,9 @@
   <main id="bench-main" tabindex="-1" class="shell">
     <section class="intro" aria-labelledby="project-name">
       <div class="intro-copy">
-        <p class="kicker">CC0-1.0 Hardware · Apache-2.0 Code · Watertight Manifold STL</p>
+        <p class="kicker">CC0-1.0 Hardware · Apache-2.0 Code</p>
         <h1 id="project-name">Open Hardware <em>Printables</em></h1>
-        <p class="lede">Parametric 3D-printable drone frames, Gridfinity desk organizers, synth enclosures, and robotics brackets generated from readable Blender 5.3 <code>build.py</code> scripts. Every part is manifold-checked and ready to slice.</p>
+        <p class="lede">Explore desk organizers, synth panels, drone frames and robotics brackets. Rotate each model, check its dimensions and adapt its Blender 5.3 <code>build.py</code> script for your project.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#exhibit">Inspect 3D Bench</a>
           <a class="btn" href="https://github.com/loopfunder/open-hardware-printables/releases/latest" target="_blank" rel="noopener">Download Release Zip ↓</a>
@@ -47,12 +52,12 @@
       </div>
       <figure class="hero-frame">
         <picture>
-          <source media="(max-width: 720px)" srcset="./shots/world-mobile.jpg">
-          <img src="./shots/world.jpg" alt="Sixteen parametric 3D-printable open hardware parts on a 20 mm fabrication cutting mat">
+          <source media="(max-width: 720px)" srcset="./shots/world-mobile.jpg" width="1080" height="1350">
+          <img src="./shots/world.jpg" width="1920" height="1200" fetchpriority="high" alt="A blue MIDI panel with eight fluted knobs sits among frame plates, organizer bins, audio panels and mounting brackets on a green cutting mat.">
         </picture>
         <figcaption>
-          <span><strong>Fabrication Cutting Mat</strong> · 4 hardware families at 1:1 print scale</span>
-          <span id="count-line" role="status">Loading desk counts…</span>
+          <span><strong>Workshop render</strong> · Tools for scale</span>
+          <span id="count-line" role="status">21 built · 11 open slots</span>
         </figcaption>
       </figure>
     </section>
@@ -60,7 +65,7 @@
     <div class="stats">
       <div class="stat">
         <div class="stat-k">Built / Planned</div>
-        <div class="stat-v" id="stat-built">16 / 32</div>
+        <div class="stat-v" id="stat-built">21 / 32</div>
         <div class="stat-s" id="stat-built-sub">4 open hardware families</div>
       </div>
       <div class="stat">
