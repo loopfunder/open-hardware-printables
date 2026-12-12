@@ -14,11 +14,11 @@
       26.1,
       19
     ],
-    "volume_cm3": 6.71,
+    "volume_cm3": 6.79,
     "filament_g": 4,
     "manifold": true,
     "non_manifold_edges": 0,
-    "stl_triangles": 3154,
+    "stl_triangles": 13178,
     "recommended_material": "PLA / Resin / PETG",
     "layer_height_mm": 0.12,
     "infill_pct": 30,
