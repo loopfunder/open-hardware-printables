@@ -50,6 +50,13 @@ function catalogPiece(id) {
   return catalogDoc?.pieces?.find((p) => (p.id || p.item_id) === id) || null;
 }
 
+// Optional exports are skipped when the Pages build has no Blender runtime.
+function fileUrl(id, format) {
+  const catalogFile = catalogPiece(id)?.files?.[format];
+  if (catalogDoc?.formats?.[format]?.served === false) return null;
+  return catalogFile?.url || `./parts/${id}/part.${format}`;
+}
+
 function formatDims(ps) {
   if (!Array.isArray(ps?.size_mm) || ps.size_mm.length < 3) return '—';
   return ps.size_mm.map((n) => Number(n).toFixed(1)).join(' × ') + ' mm';
@@ -79,14 +86,19 @@ function paintExhibit(part, { focusViewer = false } = {}) {
   setText('metric-filament', ps.filament_g != null ? `~${ps.filament_g} g` : '—');
   setText('metric-volume', ps.volume_cm3 != null ? `${ps.volume_cm3} cm³` : '—');
 
-  const stlUrl = cat?.files?.stl?.url || `./parts/${part.id}/part.stl`;
-  const usdzUrl = cat?.files?.usdz?.url || `./parts/${part.id}/part.usdz`;
-  const glbUrl = cat?.files?.glb?.url || `./parts/${part.id}/part.glb`;
-  const gltfUrl = cat?.files?.gltf?.url || `./parts/${part.id}/part.gltf`;
+  const stlUrl = fileUrl(part.id, 'stl');
+  const usdzUrl = fileUrl(part.id, 'usdz');
+  const glbUrl = fileUrl(part.id, 'glb');
+  const gltfUrl = fileUrl(part.id, 'gltf');
 
   const setHref = (id, href, dlName) => {
     const el = byId(id);
     if (!el) return;
+    el.hidden = !href;
+    if (!href) {
+      el.removeAttribute('href');
+      return;
+    }
     el.href = href;
     if (dlName) el.setAttribute('download', dlName);
   };
@@ -101,9 +113,15 @@ function paintExhibit(part, { focusViewer = false } = {}) {
   const arLink = byId('ar-link');
   const arThumb = byId('ar-thumb');
   if (arLink && arThumb) {
-    arLink.href = usdzUrl;
+    setHref('ar-link', usdzUrl);
     arThumb.src = `./thumbs/${part.id}.jpg`;
     arThumb.alt = `View ${part.title} in AR`;
+  }
+
+  const preview = byId('bench-preview');
+  if (preview) {
+    preview.src = `./thumbs/${part.id}.jpg`;
+    preview.alt = part.title;
   }
 
   const rows = [];
@@ -153,6 +171,15 @@ function renderFilterPills() {
   }));
 }
 
+function inspectPart(event, part) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+  event.preventDefault();
+  const hash = `#${part.id}`;
+  if (location.hash !== hash) history.pushState(null, '', hash);
+  paintExhibit(part, { focusViewer: true });
+  byId('exhibit').scrollIntoView({ block: 'start' });
+}
+
 function renderCatalogue() {
   const ul = byId('catalogue');
   if (!ul) return;
@@ -170,10 +197,7 @@ function renderCatalogue() {
 
     const prev = make('a', 'card-preview');
     prev.href = `#${part.id}`;
-    prev.addEventListener('click', () => {
-      paintExhibit(part, { focusViewer: true });
-      byId('exhibit')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
+    prev.addEventListener('click', (event) => inspectPart(event, part));
     const img = make('img');
     img.src = `./thumbs/${part.id}.jpg`;
     img.alt = `${part.id.toUpperCase()} ${part.title}`;
@@ -195,26 +219,28 @@ function renderCatalogue() {
 
     const links = make('div', 'prop-links');
     const dlStl = make('a', 'stl-link', '.STL ↓');
-    dlStl.href = cat?.files?.stl?.url || `./parts/${part.id}/part.stl`;
+    const stlUrl = fileUrl(part.id, 'stl');
+    if (stlUrl) dlStl.href = stlUrl;
     dlStl.setAttribute('download', `${part.id}-open-hardware.stl`);
 
     const inspect = make('a', '', 'Inspect 3D');
     inspect.href = `#${part.id}`;
-    inspect.addEventListener('click', () => {
-      paintExhibit(part, { focusViewer: true });
-      byId('exhibit')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
+    inspect.addEventListener('click', (event) => inspectPart(event, part));
 
     const ar = make('a', '', 'AR');
     ar.setAttribute('rel', 'ar');
-    ar.href = cat?.files?.usdz?.url || `./parts/${part.id}/part.usdz`;
+    const usdzUrl = fileUrl(part.id, 'usdz');
+    if (usdzUrl) ar.href = usdzUrl;
 
     const buildLink = make('a', '', 'build.py');
     buildLink.href = `./parts/${part.id}/build.py`;
     buildLink.target = '_blank';
     buildLink.rel = 'noopener';
 
-    links.append(dlStl, inspect, ar, buildLink);
+    if (stlUrl) links.append(dlStl);
+    links.append(inspect);
+    if (usdzUrl) links.append(ar);
+    links.append(buildLink);
     body.append(top, h3, meta, links);
     card.append(prev, body);
     li.append(card);
@@ -317,15 +343,28 @@ async function boot() {
     const hashId = location.hash.replace(/^#/, '');
     const initial = built.find((p) => p.id === hashId) || built[0];
     if (initial) {
-      paintExhibit(initial, { focusViewer: false });
-      await bench.mountCatalog(indexData, catalogDoc);
-      if (hashId && built.some((p) => p.id === hashId)) {
-        bench.focus(hashId);
+      // The adapter queues focus until mount completes, including any changes
+      // the visitor makes while the shared viewer loads.
+      const linked = initial.id === hashId;
+      paintExhibit(initial, { focusViewer: linked });
+      if (linked) byId('exhibit').scrollIntoView({ block: 'start', behavior: 'instant' });
+      try {
+        await bench.mountCatalog(indexData, catalogDoc);
+      } catch {
+        const selected = built.find(p => p.id === activePartId) || initial;
+        const preview = make('img');
+        preview.id = 'bench-preview';
+        preview.src = `./thumbs/${selected.id}.jpg`;
+        preview.alt = selected.title;
+        byId('part-viewer').replaceChildren(preview);
+        byId('view-overview').hidden = true;
+        document.querySelector('.board-foot span').textContent = '3D unavailable. Select a part to preview its image.';
       }
     }
   } catch (err) {
     const status = byId('load-status');
     if (status) {
+      status.hidden = false;
       status.textContent = `Could not open fabrication bench: ${err.message}`;
     }
   }
