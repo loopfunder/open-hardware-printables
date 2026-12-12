@@ -18,7 +18,7 @@ Parametric 3D-printable open hardware parts built deterministically in Blender 5
 
 ## Verification & Local Build
 
-Every part bundle under `parts/<id>/` contains `build.py`, `part.gltf`, and `part.json`:
+Each `parts/<id>/` bundle contains only `build.py`, `part.gltf` and `part.json`, up to 8 MiB combined. Define `build_part()` at the top level of the script (64 KiB maximum). The Blender runner calls only `build_part()`, even though the static check also recognizes `build()`. Use a single-line title of 3–100 characters, `"licence": "CC0-1.0"` and `"attested_original": true` in the metadata. Keep STL and other exports outside the slot.
 
 ```bash
 # Static safety + bundle check
