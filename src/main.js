@@ -25,6 +25,7 @@ let catalogDoc = null;
 let activeFamily = 'all';
 let activeSlotFamily = 'all';
 let activePartId = null;
+let pictureMode = false;
 const cardMap = new Map();
 
 const bench = createBenchViewer({
@@ -223,7 +224,7 @@ function renderCatalogue() {
     if (stlUrl) dlStl.href = stlUrl;
     dlStl.setAttribute('download', `${part.id}-open-hardware.stl`);
 
-    const inspect = make('a', '', 'Inspect 3D');
+    const inspect = make('a', '', pictureMode ? 'Preview' : 'Inspect 3D');
     inspect.href = `#${part.id}`;
     inspect.addEventListener('click', (event) => inspectPart(event, part));
 
@@ -316,6 +317,16 @@ async function hydrateDeskCounts() {
   }
 }
 
+function showPictureControls(hasGallery) {
+  pictureMode = true;
+  const button = byId('view-overview');
+  button.hidden = !hasGallery;
+  if (hasGallery) button.textContent = 'All previews';
+  document.querySelector('.board-foot span').textContent = '3D unavailable. Choose a catalogue part to preview its image.';
+  byId('part-viewer').classList.add('picture-mode');
+  renderCatalogue();
+}
+
 async function boot() {
   try {
     const [idxRes, catRes] = await Promise.all([
@@ -349,7 +360,8 @@ async function boot() {
       paintExhibit(initial, { focusViewer: linked });
       if (linked) byId('exhibit').scrollIntoView({ block: 'start', behavior: 'instant' });
       try {
-        await bench.mountCatalog(indexData, catalogDoc);
+        const handle = await bench.mountCatalog(indexData, catalogDoc);
+        if (handle?.scene === null) showPictureControls(true);
       } catch {
         const selected = built.find(p => p.id === activePartId) || initial;
         const preview = make('img');
@@ -357,8 +369,7 @@ async function boot() {
         preview.src = `./thumbs/${selected.id}.jpg`;
         preview.alt = selected.title;
         byId('part-viewer').replaceChildren(preview);
-        byId('view-overview').hidden = true;
-        document.querySelector('.board-foot span').textContent = '3D unavailable. Select a part to preview its image.';
+        showPictureControls(false);
       }
     }
   } catch (err) {

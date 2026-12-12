@@ -237,6 +237,32 @@ h2 {
   display: block;
   object-fit: contain;
 }
+.picture-mode .hbv-fallback {
+  background: var(--bg);
+}
+.picture-mode .hbv-fallback-card {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+.picture-mode .hbv-fallback-img {
+  background: var(--surface);
+}
+.picture-mode .hbv-fallback-link {
+  color: var(--text);
+}
+.picture-mode .hbv-fallback-note {
+  display: none;
+}
+.bench-stage .hbv-fallback-grid:has([hidden]) {
+  height: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+.bench-stage .hbv-fallback-grid:has([hidden]) img {
+  flex: 1;
+  min-height: 0;
+  object-fit: contain;
+}
 .stage > .hbv-credit-chip {
   position: static;
   display: flex;

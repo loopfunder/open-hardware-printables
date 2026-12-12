@@ -88,3 +88,16 @@ test('shared links request an initial view before a model has its world bounds',
   bench.focus('p001');
   assert.deepEqual(events, [['p025', true], ['p001', undefined]]);
 });
+
+test('the picture gallery follows a shared link, selection and return to all previews', async () => {
+  const calls = [];
+  const bench = createBenchViewer({
+    container: {},
+    mountViewer: async () => ({ scene: null, setVisible: ids => calls.push(ids) }),
+  });
+  bench.focus('p025');
+  await bench.mountCatalog(index, catalog);
+  bench.focus('p008');
+  bench.overview();
+  assert.deepEqual(calls, [['p025'], ['p008'], null]);
+});

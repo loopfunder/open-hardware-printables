@@ -199,6 +199,17 @@ export function createBenchViewer({ container, onPick, mountViewer = defaultMoun
         },
       });
 
+      // V1's picture gallery has no camera. Its visibility API selects images
+      // without rebuilding the original cards or their maker links.
+      if (handle?.scene === null && typeof handle.setVisible === 'function') {
+        const gallery = handle;
+        handle = {
+          ...gallery,
+          focus: id => gallery.setVisible([id]),
+          overview: () => gallery.setVisible(null),
+        };
+      }
+
       if (pendingFocusId && builtIds.has(pendingFocusId) && typeof handle?.focus === 'function') {
         handle.focus(pendingFocusId, { initial: true });
         pendingFocusId = null;
