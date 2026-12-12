@@ -19,7 +19,7 @@
     "filament_g": 5.3,
     "manifold": true,
     "non_manifold_edges": 0,
-    "stl_triangles": 5004,
+    "stl_triangles": 8134,
     "bodies": 2,
     "print_in_place_clearance_mm": 0.4,
     "hinge_travel_deg": 90,
