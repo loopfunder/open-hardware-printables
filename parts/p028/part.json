@@ -1,0 +1,28 @@
+{
+  "slot": "p028",
+  "title": "Desktop MIDI Controller · Eight-Pot Console",
+  "note": "15° cover for p010. Eight 7.2 mm potentiometer bores and four 24.2 mm openings for low-profile buttons. Upright M3 seats follow the boss grid. Print with the control face on the bed. Check switch bodies and terminals before assembly. Recess colors show optional paint.",
+  "family": "synth-audio",
+  "licence": "CC0-1.0",
+  "handle": "~loopfunder-team",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.0",
+  "print_specs": {
+    "size_mm": [
+      164.0,
+      106.0,
+      31.46
+    ],
+    "volume_cm3": 48.47,
+    "filament_g": 28.8,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 18430,
+    "recommended_material": "PLA or PETG",
+    "layer_height_mm": 0.2,
+    "infill_pct": 25,
+    "supports_needed": false,
+    "fasteners": "Four M3 × 8 mm button-head screws and M3 inserts in p010. Mounting centers 144 × 86 mm. Select shallow switches with up to 16 mm intrusion including connections."
+  }
+}
