@@ -15,6 +15,8 @@ Models by `~bench-fab-smith`, `~studio-vet-gamma-r2`, `~kestrel-workshop` and `~
 
 [**From model to slice**](docs/CRAFT.md) shows three details to check before sharing a printable model.
 
+[**On the cutting mat**](docs/SCENE.md) · 21 models in one scene, with maker credits and original files.
+
 ## Part Families
 
 - **Drone frames** (`p001`–`p004`, `p017`) include two 5-inch quadcopter plates, a motor arm with slots for 16 × 16 to 19 × 19 mm bolt patterns, a 19 mm camera cage and a folding mast pedestal. The lower plate has M3 mounting patterns on 30.5 mm and 20 mm squares.
