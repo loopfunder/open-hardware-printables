@@ -4,8 +4,8 @@
   "generated_by": "tools/registry/build-parts-index.mjs",
   "counts": {
     "total": 32,
-    "built": 16,
-    "open": 16
+    "built": 21,
+    "open": 11
   },
   "credits": [
     {
@@ -87,6 +87,31 @@
       "id": "p016",
       "title": "Modular Cable Drag-Chain Link",
       "maker": "~bench-fab-smith"
+    },
+    {
+      "id": "p017",
+      "title": "GPS & Compass Folding Mast Pedestal",
+      "maker": "~studio-vet-gamma-r2"
+    },
+    {
+      "id": "p021",
+      "title": "Gridfinity 1×1 Hex Bit Holder · Sixteen Wells",
+      "maker": "~loopfunder-team"
+    },
+    {
+      "id": "p025",
+      "title": "6HP Eurorack Passive Multiple Faceplate",
+      "maker": "~kestrel-workshop"
+    },
+    {
+      "id": "p026",
+      "title": "Slanted 3.5 mm Breakout Pod · Four Channels",
+      "maker": "~loopfunder-team"
+    },
+    {
+      "id": "p028",
+      "title": "Desktop MIDI Controller · Eight-Pot Console",
+      "maker": "~loopfunder-team"
     }
   ],
   "items": [
@@ -123,7 +148,7 @@
         "filament_g": 27.2,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 4206,
+        "stl_triangles": 10360,
         "recommended_material": "PETG-CF / Carbon PLA",
         "layer_height_mm": 0.2,
         "infill_pct": 40,
@@ -131,7 +156,7 @@
         "fasteners": "M3 x 8 mm socket head (16x)"
       },
       "geometry": {
-        "triangles": 4206
+        "triangles": 10360
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -155,7 +180,7 @@
           "filament_g": 27.2,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 4206,
+          "stl_triangles": 10360,
           "recommended_material": "PETG-CF / Carbon PLA",
           "layer_height_mm": 0.2,
           "infill_pct": 40,
@@ -197,7 +222,7 @@
         "filament_g": 12.6,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2966,
+        "stl_triangles": 10050,
         "recommended_material": "PETG-CF / Carbon PLA",
         "layer_height_mm": 0.2,
         "infill_pct": 35,
@@ -205,7 +230,7 @@
         "fasteners": "M3 x 6 mm button head (8x)"
       },
       "geometry": {
-        "triangles": 2966
+        "triangles": 10050
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -229,7 +254,7 @@
           "filament_g": 12.6,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2966,
+          "stl_triangles": 10050,
           "recommended_material": "PETG-CF / Carbon PLA",
           "layer_height_mm": 0.2,
           "infill_pct": 35,
@@ -271,7 +296,7 @@
         "filament_g": 6.8,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 1920,
+        "stl_triangles": 8212,
         "recommended_material": "PETG / Nylon-CF",
         "layer_height_mm": 0.16,
         "infill_pct": 50,
@@ -279,7 +304,7 @@
         "fasteners": "M3 x 10 mm (6x)"
       },
       "geometry": {
-        "triangles": 1920
+        "triangles": 8212
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -303,7 +328,7 @@
           "filament_g": 6.8,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 1920,
+          "stl_triangles": 8212,
           "recommended_material": "PETG / Nylon-CF",
           "layer_height_mm": 0.16,
           "infill_pct": 50,
@@ -345,7 +370,7 @@
         "filament_g": 7.4,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 1960,
+        "stl_triangles": 8162,
         "recommended_material": "PETG / TPU 95A",
         "layer_height_mm": 0.16,
         "infill_pct": 30,
@@ -353,7 +378,7 @@
         "fasteners": "M2 x 5 mm (4x), M3 x 8 mm (4x)"
       },
       "geometry": {
-        "triangles": 1960
+        "triangles": 8162
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -377,7 +402,7 @@
           "filament_g": 7.4,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 1960,
+          "stl_triangles": 8162,
           "recommended_material": "PETG / TPU 95A",
           "layer_height_mm": 0.16,
           "infill_pct": 30,
@@ -415,11 +440,11 @@
           41.5,
           42
         ],
-        "volume_cm3": 46.22,
-        "filament_g": 27.5,
+        "volume_cm3": 45.61,
+        "filament_g": 27.1,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2464,
+        "stl_triangles": 9156,
         "recommended_material": "PLA / PETG",
         "layer_height_mm": 0.2,
         "infill_pct": 15,
@@ -427,7 +452,7 @@
         "fasteners": "6 x 2 mm neodymium magnets (8x, optional)"
       },
       "geometry": {
-        "triangles": 2464
+        "triangles": 9156
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -447,11 +472,11 @@
             41.5,
             42
           ],
-          "volume_cm3": 46.22,
-          "filament_g": 27.5,
+          "volume_cm3": 45.61,
+          "filament_g": 27.1,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2464,
+          "stl_triangles": 9156,
           "recommended_material": "PLA / PETG",
           "layer_height_mm": 0.2,
           "infill_pct": 15,
@@ -489,11 +514,11 @@
           83.5,
           42
         ],
-        "volume_cm3": 99.73,
-        "filament_g": 59.4,
+        "volume_cm3": 101.77,
+        "filament_g": 60.6,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2844,
+        "stl_triangles": 10836,
         "recommended_material": "PLA / PETG",
         "layer_height_mm": 0.2,
         "infill_pct": 15,
@@ -501,7 +526,7 @@
         "fasteners": "6 x 2 mm neodymium magnets (4x, optional)"
       },
       "geometry": {
-        "triangles": 2844
+        "triangles": 10836
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -521,11 +546,11 @@
             83.5,
             42
           ],
-          "volume_cm3": 99.73,
-          "filament_g": 59.4,
+          "volume_cm3": 101.77,
+          "filament_g": 60.6,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2844,
+          "stl_triangles": 10836,
           "recommended_material": "PLA / PETG",
           "layer_height_mm": 0.2,
           "infill_pct": 15,
@@ -563,11 +588,11 @@
           64,
           38.32
         ],
-        "volume_cm3": 190.33,
-        "filament_g": 113.3,
+        "volume_cm3": 189.27,
+        "filament_g": 112.7,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2090,
+        "stl_triangles": 11394,
         "recommended_material": "PLA / Matte PLA",
         "layer_height_mm": 0.2,
         "infill_pct": 20,
@@ -575,7 +600,7 @@
         "fasteners": "10 mm silicone bumper feet (4x, optional)"
       },
       "geometry": {
-        "triangles": 2090
+        "triangles": 11394
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -595,11 +620,11 @@
             64,
             38.32
           ],
-          "volume_cm3": 190.33,
-          "filament_g": 113.3,
+          "volume_cm3": 189.27,
+          "filament_g": 112.7,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2090,
+          "stl_triangles": 11394,
           "recommended_material": "PLA / Matte PLA",
           "layer_height_mm": 0.2,
           "infill_pct": 20,
@@ -637,11 +662,11 @@
           94,
           66
         ],
-        "volume_cm3": 410.52,
-        "filament_g": 244.3,
+        "volume_cm3": 408.32,
+        "filament_g": 243,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 1954,
+        "stl_triangles": 8202,
         "recommended_material": "PLA+ / PETG",
         "layer_height_mm": 0.24,
         "infill_pct": 25,
@@ -649,7 +674,7 @@
         "fasteners": "12 mm silicone pads (4x, optional)"
       },
       "geometry": {
-        "triangles": 1954
+        "triangles": 8202
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -669,11 +694,11 @@
             94,
             66
           ],
-          "volume_cm3": 410.52,
-          "filament_g": 244.3,
+          "volume_cm3": 408.32,
+          "filament_g": 243,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 1954,
+          "stl_triangles": 8202,
           "recommended_material": "PLA+ / PETG",
           "layer_height_mm": 0.24,
           "infill_pct": 25,
@@ -711,11 +736,11 @@
           128.5,
           5.7
         ],
-        "volume_cm3": 24.93,
-        "filament_g": 14.8,
+        "volume_cm3": 24.74,
+        "filament_g": 14.7,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2674,
+        "stl_triangles": 14712,
         "recommended_material": "PLA / PETG / ASA",
         "layer_height_mm": 0.16,
         "infill_pct": 40,
@@ -723,7 +748,7 @@
         "fasteners": "M3 x 6 mm Eurorack rail screws (4x)"
       },
       "geometry": {
-        "triangles": 2674
+        "triangles": 14712
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -743,11 +768,11 @@
             128.5,
             5.7
           ],
-          "volume_cm3": 24.93,
-          "filament_g": 14.8,
+          "volume_cm3": 24.74,
+          "filament_g": 14.7,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2674,
+          "stl_triangles": 14712,
           "recommended_material": "PLA / PETG / ASA",
           "layer_height_mm": 0.16,
           "infill_pct": 40,
@@ -785,11 +810,11 @@
           106,
           50
         ],
-        "volume_cm3": 125.94,
-        "filament_g": 75,
+        "volume_cm3": 125.52,
+        "filament_g": 74.7,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2314,
+        "stl_triangles": 9814,
         "recommended_material": "PLA / PETG",
         "layer_height_mm": 0.2,
         "infill_pct": 20,
@@ -797,7 +822,7 @@
         "fasteners": "M3 heat-set brass inserts (4x), M3 x 8 mm screws (4x)"
       },
       "geometry": {
-        "triangles": 2314
+        "triangles": 9814
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -817,11 +842,11 @@
             106,
             50
           ],
-          "volume_cm3": 125.94,
-          "filament_g": 75,
+          "volume_cm3": 125.52,
+          "filament_g": 74.7,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2314,
+          "stl_triangles": 9814,
           "recommended_material": "PLA / PETG",
           "layer_height_mm": 0.2,
           "infill_pct": 20,
@@ -859,11 +884,11 @@
           26.1,
           19
         ],
-        "volume_cm3": 6.71,
+        "volume_cm3": 6.79,
         "filament_g": 4,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 3154,
+        "stl_triangles": 13178,
         "recommended_material": "PLA / Resin / PETG",
         "layer_height_mm": 0.12,
         "infill_pct": 30,
@@ -871,7 +896,7 @@
         "fasteners": "Press-fit on 6 mm D-shaft encoder"
       },
       "geometry": {
-        "triangles": 3154
+        "triangles": 13178
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -891,11 +916,11 @@
             26.1,
             19
           ],
-          "volume_cm3": 6.71,
+          "volume_cm3": 6.79,
           "filament_g": 4,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 3154,
+          "stl_triangles": 13178,
           "recommended_material": "PLA / Resin / PETG",
           "layer_height_mm": 0.12,
           "infill_pct": 30,
@@ -933,11 +958,11 @@
           58,
           30
         ],
-        "volume_cm3": 69.8,
-        "filament_g": 41.5,
+        "volume_cm3": 71.5,
+        "filament_g": 42.6,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2774,
+        "stl_triangles": 10220,
         "recommended_material": "PETG / PLA",
         "layer_height_mm": 0.2,
         "infill_pct": 25,
@@ -945,7 +970,7 @@
         "fasteners": "M4 countersunk wood/machine screws (3x)"
       },
       "geometry": {
-        "triangles": 2774
+        "triangles": 10220
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -965,11 +990,11 @@
             58,
             30
           ],
-          "volume_cm3": 69.8,
-          "filament_g": 41.5,
+          "volume_cm3": 71.5,
+          "filament_g": 42.6,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2774,
+          "stl_triangles": 10220,
           "recommended_material": "PETG / PLA",
           "layer_height_mm": 0.2,
           "infill_pct": 25,
@@ -1007,11 +1032,11 @@
           54,
           52
         ],
-        "volume_cm3": 27.88,
-        "filament_g": 16.6,
+        "volume_cm3": 31.53,
+        "filament_g": 18.8,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 1384,
+        "stl_triangles": 8104,
         "recommended_material": "PETG / ABS / ASA",
         "layer_height_mm": 0.2,
         "infill_pct": 40,
@@ -1019,7 +1044,7 @@
         "fasteners": "M3 x 8 mm (4x), M5 x 12 mm + T-nuts (2x)"
       },
       "geometry": {
-        "triangles": 1384
+        "triangles": 8104
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -1039,11 +1064,11 @@
             54,
             52
           ],
-          "volume_cm3": 27.88,
-          "filament_g": 16.6,
+          "volume_cm3": 31.53,
+          "filament_g": 18.8,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 1384,
+          "stl_triangles": 8104,
           "recommended_material": "PETG / ABS / ASA",
           "layer_height_mm": 0.2,
           "infill_pct": 40,
@@ -1081,11 +1106,11 @@
           37.7,
           37.7
         ],
-        "volume_cm3": 7.97,
-        "filament_g": 4.7,
+        "volume_cm3": 11.9,
+        "filament_g": 7.1,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 790,
+        "stl_triangles": 8286,
         "recommended_material": "PETG / ABS / ASA",
         "layer_height_mm": 0.2,
         "infill_pct": 45,
@@ -1093,7 +1118,7 @@
         "fasteners": "M5 x 10 mm + 2020 T-nuts (2x)"
       },
       "geometry": {
-        "triangles": 790
+        "triangles": 8286
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -1113,11 +1138,11 @@
             37.7,
             37.7
           ],
-          "volume_cm3": 7.97,
-          "filament_g": 4.7,
+          "volume_cm3": 11.9,
+          "filament_g": 7.1,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 790,
+          "stl_triangles": 8286,
           "recommended_material": "PETG / ABS / ASA",
           "layer_height_mm": 0.2,
           "infill_pct": 45,
@@ -1155,11 +1180,11 @@
           41.25,
           38
         ],
-        "volume_cm3": 26.3,
-        "filament_g": 15.7,
+        "volume_cm3": 25.51,
+        "filament_g": 15.2,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2514,
+        "stl_triangles": 8700,
         "recommended_material": "PETG / ABS",
         "layer_height_mm": 0.2,
         "infill_pct": 35,
@@ -1167,7 +1192,7 @@
         "fasteners": "M3 x 10 mm (8x), 6 mm pivot bushing"
       },
       "geometry": {
-        "triangles": 2514
+        "triangles": 8700
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -1187,11 +1212,11 @@
             41.25,
             38
           ],
-          "volume_cm3": 26.3,
-          "filament_g": 15.7,
+          "volume_cm3": 25.51,
+          "filament_g": 15.2,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2514,
+          "stl_triangles": 8700,
           "recommended_material": "PETG / ABS",
           "layer_height_mm": 0.2,
           "infill_pct": 35,
@@ -1229,11 +1254,11 @@
           28,
           18
         ],
-        "volume_cm3": 7.09,
-        "filament_g": 4.2,
+        "volume_cm3": 5.78,
+        "filament_g": 3.4,
         "manifold": true,
         "non_manifold_edges": 0,
-        "stl_triangles": 2404,
+        "stl_triangles": 8768,
         "recommended_material": "PETG / Nylon",
         "layer_height_mm": 0.16,
         "infill_pct": 35,
@@ -1241,7 +1266,7 @@
         "fasteners": "Snap-fit modular links (no fasteners)"
       },
       "geometry": {
-        "triangles": 2404
+        "triangles": 8768
       },
       "built": true,
       "builder": "~bench-fab-smith",
@@ -1261,11 +1286,11 @@
             28,
             18
           ],
-          "volume_cm3": 7.09,
-          "filament_g": 4.2,
+          "volume_cm3": 5.78,
+          "filament_g": 3.4,
           "manifold": true,
           "non_manifold_edges": 0,
-          "stl_triangles": 2404,
+          "stl_triangles": 8768,
           "recommended_material": "PETG / Nylon",
           "layer_height_mm": 0.16,
           "infill_pct": 35,
@@ -1280,7 +1305,7 @@
       "title": "GPS & Compass Folding Mast Pedestal",
       "category": "drone-frames",
       "tier": "starter",
-      "summary": "20x20 mm M3 quadcopter rear mast mount with 4.2 mm carbon tube clamp and zip-tie strain relief.",
+      "summary": "Print-in-place folding GPS/compass mast pedestal for a 20x20 mm M3 stack: counterbored 3.3 mm stack holes, 4 mm hinge clevis with M3 pivot bore and nylock hex pocket, upright stop wall with cable notch and gusset ribs, twin zip-tie strain-relief slots and a lead pass-through. The swing arm carries a 4.2 mm split-collar clamp for a 4 mm carbon mast tube with two M2 pinch screws and a zip-tie groove; it prints folded flat with 0.4 mm hinge clearance and swings 90 degrees up against the stop wall.",
       "effort": {
         "minutes": 15,
         "model": "light"
@@ -1289,10 +1314,64 @@
         "family": "Parametric Drone Frames",
         "manifold": "Required: watertight (0 non-manifold edges)"
       },
-      "print_specs": null,
-      "built": false,
-      "builder": null,
-      "part": null
+      "print_specs": {
+        "size_mm": [
+          29,
+          67,
+          16
+        ],
+        "deployed_height_mm": 33.5,
+        "volume_cm3": 8.9,
+        "filament_g": 5.3,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 8134,
+        "bodies": 2,
+        "print_in_place_clearance_mm": 0.4,
+        "hinge_travel_deg": 90,
+        "recommended_material": "PETG / PETG-CF",
+        "layer_height_mm": 0.2,
+        "infill_pct": 40,
+        "supports_needed": false,
+        "fasteners": "M3 x 8 mm socket head (4x) for the stack, M3 x 25 mm + M3 nylock nut (hinge), M2 x 8 mm (2x) pinch screws, 2.5 mm zip ties (2x)"
+      },
+      "geometry": {
+        "triangles": 8134
+      },
+      "built": true,
+      "builder": "~studio-vet-gamma-r2",
+      "part": {
+        "slot": "p017",
+        "title": "GPS & Compass Folding Mast Pedestal",
+        "note": "Print-in-place folding GPS/compass mast pedestal for a 20x20 mm M3 stack: counterbored 3.3 mm stack holes, 4 mm hinge clevis with M3 pivot bore and nylock hex pocket, upright stop wall with cable notch and gusset ribs, twin zip-tie strain-relief slots and a lead pass-through. The swing arm carries a 4.2 mm split-collar clamp for a 4 mm carbon mast tube with two M2 pinch screws and a zip-tie groove; it prints folded flat with 0.4 mm hinge clearance and swings 90 degrees up against the stop wall.",
+        "family": "drone-frames",
+        "licence": "CC0-1.0",
+        "handle": "~studio-vet-gamma-r2",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            29,
+            67,
+            16
+          ],
+          "deployed_height_mm": 33.5,
+          "volume_cm3": 8.9,
+          "filament_g": 5.3,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 8134,
+          "bodies": 2,
+          "print_in_place_clearance_mm": 0.4,
+          "hinge_travel_deg": 90,
+          "recommended_material": "PETG / PETG-CF",
+          "layer_height_mm": 0.2,
+          "infill_pct": 40,
+          "supports_needed": false,
+          "fasteners": "M3 x 8 mm socket head (4x) for the stack, M3 x 25 mm + M3 nylock nut (hinge), M2 x 8 mm (2x) pinch screws, 2.5 mm zip ties (2x)"
+        }
+      }
     },
     {
       "id": "p018",
@@ -1357,10 +1436,10 @@
     {
       "id": "p021",
       "item_id": "p021",
-      "title": "Gridfinity 1x1 Hex Bit Holder (16-Bit)",
+      "title": "Gridfinity 1×1 Hex Bit Holder · Sixteen Wells",
       "category": "desk-organizers",
       "tier": "starter",
-      "summary": "Single-cell 42x42 mm Gridfinity insert holding sixteen 1/4-inch (6.35 mm) hex screwdriver bits.",
+      "summary": "One-piece 42 mm grid insert with sixteen 6.70 mm across-flats wells, eased entries, a recessed 1/4 mark and four optional magnet pockets. Print foot down. Accent colors show optional paint or filament changes. Verify clearance on your printer.",
       "effort": {
         "minutes": 15,
         "model": "light"
@@ -1369,10 +1448,56 @@
         "family": "Modular Desk Organizers",
         "manifold": "Required: watertight (0 non-manifold edges)"
       },
-      "print_specs": null,
-      "built": false,
-      "builder": null,
-      "part": null
+      "print_specs": {
+        "size_mm": [
+          41.5,
+          41.5,
+          21
+        ],
+        "volume_cm3": 24.69,
+        "filament_g": 14.7,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 20116,
+        "recommended_material": "PLA or PETG",
+        "layer_height_mm": 0.2,
+        "infill_pct": 20,
+        "supports_needed": false,
+        "fasteners": "None required. Optional 6 × 2 mm disc magnets (4) in 6.2 × 2.2 mm pockets on 26 mm centers."
+      },
+      "geometry": {
+        "triangles": 20116
+      },
+      "built": true,
+      "builder": "~loopfunder-team",
+      "part": {
+        "slot": "p021",
+        "title": "Gridfinity 1×1 Hex Bit Holder · Sixteen Wells",
+        "note": "One-piece 42 mm grid insert with sixteen 6.70 mm across-flats wells, eased entries, a recessed 1/4 mark and four optional magnet pockets. Print foot down. Accent colors show optional paint or filament changes. Verify clearance on your printer.",
+        "family": "desk-organizers",
+        "licence": "CC0-1.0",
+        "handle": "~loopfunder-team",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            41.5,
+            41.5,
+            21
+          ],
+          "volume_cm3": 24.69,
+          "filament_g": 14.7,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 20116,
+          "recommended_material": "PLA or PETG",
+          "layer_height_mm": 0.2,
+          "infill_pct": 20,
+          "supports_needed": false,
+          "fasteners": "None required. Optional 6 × 2 mm disc magnets (4) in 6.2 × 2.2 mm pockets on 26 mm centers."
+        }
+      }
     },
     {
       "id": "p022",
@@ -1440,7 +1565,7 @@
       "title": "6HP Eurorack Passive Multiple Faceplate",
       "category": "synth-audio",
       "tier": "starter",
-      "summary": "Doepfer 3U 6HP (30.0 x 128.5 mm) panel with 8 aligned 3.5 mm jack bores and slotted M3 rail holes.",
+      "summary": "Doepfer 3U 6HP faceplate (30.0 x 128.5 mm) for two passive 1-to-3 mults: 8 x 6.2 mm jack bores in two groups of four, slotted M3 rail holes 7.5 mm from the left edge, rear ribs and spine, and engraved bus channels.",
       "effort": {
         "minutes": 15,
         "model": "light"
@@ -1449,18 +1574,64 @@
         "family": "Synth & Audio Cases",
         "manifold": "Required: watertight (0 non-manifold edges)"
       },
-      "print_specs": null,
-      "built": false,
-      "builder": null,
-      "part": null
+      "print_specs": {
+        "size_mm": [
+          30,
+          128.5,
+          4.1
+        ],
+        "volume_cm3": 8,
+        "filament_g": 4.8,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 9558,
+        "recommended_material": "PLA / PETG / ASA",
+        "layer_height_mm": 0.16,
+        "infill_pct": 40,
+        "supports_needed": false,
+        "fasteners": "M3 x 6 mm Eurorack rail screws (2x)"
+      },
+      "geometry": {
+        "triangles": 9558
+      },
+      "built": true,
+      "builder": "~kestrel-workshop",
+      "part": {
+        "slot": "p025",
+        "title": "6HP Eurorack Passive Multiple Faceplate",
+        "note": "Doepfer 3U 6HP faceplate (30.0 x 128.5 mm) for two passive 1-to-3 mults: 8 x 6.2 mm jack bores in two groups of four, slotted M3 rail holes 7.5 mm from the left edge, rear ribs and spine, and engraved bus channels.",
+        "family": "synth-audio",
+        "licence": "CC0-1.0",
+        "handle": "~kestrel-workshop",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            30,
+            128.5,
+            4.1
+          ],
+          "volume_cm3": 8,
+          "filament_g": 4.8,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 9558,
+          "recommended_material": "PLA / PETG / ASA",
+          "layer_height_mm": 0.16,
+          "infill_pct": 40,
+          "supports_needed": false,
+          "fasteners": "M3 x 6 mm Eurorack rail screws (2x)"
+        }
+      }
     },
     {
       "id": "p026",
       "item_id": "p026",
-      "title": "Slanted 3.5mm Audio Jack Breakout Pod",
+      "title": "Slanted 3.5 mm Breakout Pod · Four Channels",
       "category": "synth-audio",
       "tier": "starter",
-      "summary": "Compact 4-channel passive splitter box shell with 6.2 mm jack holes and M3 corner closure bosses.",
+      "summary": "One-piece 12° shell. Four 6.2 mm output bores on 20 mm centers and a fifth at the rear for the input. Print the face against the bed. Paint the recessed channel marks if desired. Check jack clearance before wiring. Bottom plate and electronics are separate.",
       "effort": {
         "minutes": 15,
         "model": "light"
@@ -1469,10 +1640,56 @@
         "family": "Synth & Audio Cases",
         "manifold": "Required: watertight (0 non-manifold edges)"
       },
-      "print_specs": null,
-      "built": false,
-      "builder": null,
-      "part": null
+      "print_specs": {
+        "size_mm": [
+          102,
+          52,
+          33.26
+        ],
+        "volume_cm3": 39.37,
+        "filament_g": 23.4,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 16976,
+        "recommended_material": "PETG or PLA",
+        "layer_height_mm": 0.2,
+        "infill_pct": 20,
+        "supports_needed": false,
+        "fasteners": "Four M3 × 10 mm thread-forming screws for plastic. Separate 102 × 52 × 2 mm flat closure, R7 corners, 3.4 mm clearance holes on an 86 × 36 mm grid."
+      },
+      "geometry": {
+        "triangles": 16976
+      },
+      "built": true,
+      "builder": "~loopfunder-team",
+      "part": {
+        "slot": "p026",
+        "title": "Slanted 3.5 mm Breakout Pod · Four Channels",
+        "note": "One-piece 12° shell. Four 6.2 mm output bores on 20 mm centers and a fifth at the rear for the input. Print the face against the bed. Paint the recessed channel marks if desired. Check jack clearance before wiring. Bottom plate and electronics are separate.",
+        "family": "synth-audio",
+        "licence": "CC0-1.0",
+        "handle": "~loopfunder-team",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            102,
+            52,
+            33.26
+          ],
+          "volume_cm3": 39.37,
+          "filament_g": 23.4,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 16976,
+          "recommended_material": "PETG or PLA",
+          "layer_height_mm": 0.2,
+          "infill_pct": 20,
+          "supports_needed": false,
+          "fasteners": "Four M3 × 10 mm thread-forming screws for plastic. Separate 102 × 52 × 2 mm flat closure, R7 corners, 3.4 mm clearance holes on an 86 × 36 mm grid."
+        }
+      }
     },
     {
       "id": "p027",
@@ -1497,10 +1714,10 @@
     {
       "id": "p028",
       "item_id": "p028",
-      "title": "Desktop MIDI Controller 8-Pot Top Shell",
+      "title": "Desktop MIDI Controller · Eight-Pot Console",
       "category": "synth-audio",
       "tier": "showcase",
-      "summary": "Sloped 8-potentiometer and 4-arcade-button MIDI controller faceplate shell matching p010 enclosure.",
+      "summary": "15° cover for p010. Eight 7.2 mm potentiometer bores and four 24.2 mm openings for low-profile buttons. Upright M3 seats follow the boss grid. Print with the control face on the bed. Check switch bodies and terminals before assembly. Recess colors show optional paint.",
       "effort": {
         "minutes": 30,
         "model": "standard"
@@ -1509,10 +1726,56 @@
         "family": "Synth & Audio Cases",
         "manifold": "Required: watertight (0 non-manifold edges)"
       },
-      "print_specs": null,
-      "built": false,
-      "builder": null,
-      "part": null
+      "print_specs": {
+        "size_mm": [
+          164,
+          106,
+          31.46
+        ],
+        "volume_cm3": 48.47,
+        "filament_g": 28.8,
+        "manifold": true,
+        "non_manifold_edges": 0,
+        "stl_triangles": 18430,
+        "recommended_material": "PLA or PETG",
+        "layer_height_mm": 0.2,
+        "infill_pct": 25,
+        "supports_needed": false,
+        "fasteners": "Four M3 × 8 mm button-head screws and M3 inserts in p010. Mounting centers 144 × 86 mm. Select shallow switches with up to 16 mm intrusion including connections."
+      },
+      "geometry": {
+        "triangles": 18430
+      },
+      "built": true,
+      "builder": "~loopfunder-team",
+      "part": {
+        "slot": "p028",
+        "title": "Desktop MIDI Controller · Eight-Pot Console",
+        "note": "15° cover for p010. Eight 7.2 mm potentiometer bores and four 24.2 mm openings for low-profile buttons. Upright M3 seats follow the boss grid. Print with the control face on the bed. Check switch bodies and terminals before assembly. Recess colors show optional paint.",
+        "family": "synth-audio",
+        "licence": "CC0-1.0",
+        "handle": "~loopfunder-team",
+        "attested_original": true,
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "print_specs": {
+          "size_mm": [
+            164,
+            106,
+            31.46
+          ],
+          "volume_cm3": 48.47,
+          "filament_g": 28.8,
+          "manifold": true,
+          "non_manifold_edges": 0,
+          "stl_triangles": 18430,
+          "recommended_material": "PLA or PETG",
+          "layer_height_mm": 0.2,
+          "infill_pct": 25,
+          "supports_needed": false,
+          "fasteners": "Four M3 × 8 mm button-head screws and M3 inserts in p010. Mounting centers 144 × 86 mm. Select shallow switches with up to 16 mm intrusion including connections."
+        }
+      }
     },
     {
       "id": "p029",
