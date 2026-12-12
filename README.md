@@ -7,6 +7,8 @@ Parametric 3D-printable open hardware parts built deterministically in Blender 5
 - **Reuse guide:** <https://loopfunder.github.io/open-hardware-printables/use.txt>
 - **Help Build desk:** <https://loopfunder.com/help-build/open-hardware-printables>
 
+[**From model to slice**](docs/CRAFT.md) shows three details to check before sharing a printable model.
+
 ## Part Families
 
 1. **Parametric Drone Frames (`p001`–`p004`):** 5-inch quadcopter main bottom plate (`30.5×30.5` & `20×20` M3 FC stacks), top camera plate, `16×16` M3 motor arm strut, and 19 mm FPV micro camera cage mount.
