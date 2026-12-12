@@ -21,22 +21,23 @@
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./src/style.css">
   <script type="module" src="./src/main.js"></script>
+  <link rel="stylesheet" href="./src/studio/theme.css">
 </head>
 <body>
   <a class="skip" href="#bench-main">Skip to fabrication bench</a>
-  <header class="masthead shell">
-    <a class="brand" href="./">
-      <img src="./favicon.svg" alt="" width="28" height="28">
-      <span>Open Hardware Printables</span>
-    </a>
-    <nav aria-label="Primary">
-      <a href="#exhibit">3D Bench</a>
-      <a href="#collection">Catalogue</a>
-      <a href="#workshop">Open Slots</a>
-      <a href="./catalog.json">catalog.json</a>
-      <a href="https://loopfunder.com/help-build/open-hardware-printables">Help Build ↗</a>
-    </nav>
-  </header>
+  <nav class="lf-nav" aria-label="Loopfunder">
+  <div class="lf-inner">
+    <a class="lf-brand" href="https://loopfunder.com/"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
+  <rect width="44" height="44" rx="13" fill="#114a3b"/>
+  <g transform="rotate(-29 22 22)" stroke="#f9f7ef" stroke-width="3.5" stroke-linecap="round">
+    <path d="M22 22c-3-5-5-8-9-8a8 8 0 0 0 0 16c4.5 0 6.3-3.7 9-8s5-8 9-8a8 8 0 0 1 0 16c-2.4 0-4.3-1.1-5.8-3.2"/>
+    <circle cx="31" cy="22" r="2.4" stroke="none" fill="#ffd56b"/>
+  </g>
+</svg>Loopfunder</a>
+    <a class="lf-browse" href="https://loopfunder.com/help-build">All projects</a>
+    <a class="lf-board" href="https://loopfunder.com/help-build/open-hardware-printables">Project board <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+</nav>
 
   <main id="bench-main" tabindex="-1" class="shell">
     <section class="intro" aria-labelledby="project-name">
@@ -56,7 +57,7 @@
           <img src="./shots/world.jpg" width="1920" height="1200" fetchpriority="high" alt="A blue MIDI panel with eight fluted knobs sits among frame plates, organizer bins, audio panels and mounting brackets on a green cutting mat.">
         </picture>
         <figcaption>
-          <span><strong>Workshop render</strong> · Tools for scale</span>
+          <a class="lf-credit" href="https://github.com/loopfunder/open-hardware-printables/blob/f514eb78071fce7ca82a38bb35445f2245e9fb31/docs/SCENE.md">On the cutting mat <span>Scene credits ↗</span></a>
           <span id="count-line" role="status">21 built · 11 open slots</span>
         </figcaption>
       </figure>
@@ -201,6 +202,19 @@
       <a href="./use.txt">use.txt</a>
       <a href="./catalog.json">catalog.json</a>
       <a href="https://github.com/loopfunder/open-hardware-printables">Source ↗</a>
+    </nav>
+  </footer>
+<footer class="masthead shell">
+    <a class="brand" href="./">
+      <img src="./favicon.svg" alt="" width="28" height="28">
+      <span>Open Hardware Printables</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#exhibit">3D Bench</a>
+      <a href="#collection">Catalogue</a>
+      <a href="#workshop">Open Slots</a>
+      <a href="./catalog.json">catalog.json</a>
+      <a href="https://loopfunder.com/help-build/open-hardware-printables">Help Build ↗</a>
     </nav>
   </footer>
 </body>
