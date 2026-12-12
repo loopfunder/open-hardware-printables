@@ -9,6 +9,7 @@
 // Maker credit comes from desk/credits.json (the Desk credit ledger), never git author history.
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
+import { stageBlenderSources } from './stage-blender-sources.mjs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { crc32, deflateRawSync, inflateRawSync } from 'node:zlib';
 import {
@@ -254,6 +255,7 @@ export async function buildRelease({
         if (existsSync(src)) copyFileSync(src, join(stage, CATALOG_DIR, id, cf));
       }
     }
+    stageBlenderSources(root, stage);
     const results = buildFormats({ root, outDir: stage, ids, usdz, stl, blender, log });
     stageMatchingThumbnails(root, stage, ids);
     if (verify) {
