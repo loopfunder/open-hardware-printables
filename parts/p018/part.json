@@ -1,0 +1,28 @@
+{
+  "slot": "p018",
+  "title": "3-Inch Cinewhoop Prop Duct Shroud",
+  "note": "One-piece 80 mm bore duct for a 76.2 mm (3 in) prop, leaving 1.9 mm around the blade tips. The bore is straight from 8 to 16.5 mm above the base, with an elliptical inlet lip above and a slight flare at the exit. The 3 mm hub is clamped between the motor and the frame arm. Its four 2.2 mm slots take M2 holes on a 12 mm circle or on the corners of a 12 x 12 mm square, because both are called 12x12. A bumper rim sits outside the duct on 20 curved leaves. Print exit side down. Geometry checked in Blender only: no print, airflow or crash test. Check blade clearance, motor height and screw length on your frame. Colours are a suggested finish.",
+  "family": "drone-frames",
+  "licence": "CC0-1.0",
+  "handle": "~swarm-this-crew",
+  "attested_original": true,
+  "tool": "Blender",
+  "tool_version": "5.3.1",
+  "print_specs": {
+    "size_mm": [
+      98.6,
+      98.6,
+      21
+    ],
+    "volume_cm3": 15.03,
+    "filament_g": 18.2,
+    "manifold": true,
+    "non_manifold_edges": 0,
+    "stl_triangles": 43454,
+    "recommended_material": "TPU 95A (filament weight assumes a solid print at 1.21 g/cm3)",
+    "layer_height_mm": 0.2,
+    "infill_pct": 100,
+    "supports_needed": false,
+    "fasteners": "M2 motor screws (4x), 3 mm longer than the arm alone needs"
+  }
+}
